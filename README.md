@@ -4,10 +4,9 @@
 
 <h1 align="center">Elements</h1>
 
-<p align="center">
+<p align="left">
   A periodic table browser for GNOME. It presents all 118 known chemical elements
-  in the familiar layout and lets you explore their properties without leaving the
-  table.
+  in the familiar layout and lets you explore their properties.
 </p>
 
 ![The periodic table with the detail sidebar](data/screenshots/frontpage-1.png)
@@ -15,12 +14,13 @@
 ## Features
 
 - Filter by property group, classification and share of Earth's core
-- Discovery timeline slider that reveals elements year by year
+- Discovery timeline slider that reveals discovered elements year by year
 - State-of-aggregation slider showing solid, liquid and gas phases at any temperature
 - Detail sidebar with atomic mass, density, melting and boiling points, half-life,
-  discovery year and discoverer — a blank value says why it is blank
+  discovery year and discoverer.
 - Fast search over element names, symbols, atomic numbers and classifications
-- Keyboard navigation across the table and several colour schemes
+- Keyboard navigation across the table.
+- Dark and light colour theme.
 
 ## Install
 
@@ -59,46 +59,6 @@ Then start it with `elements`. `ninja -C build uninstall` removes it again.
 | ![Detail sidebar for oxygen](data/screenshots/table-sidebar-light.png) | ![Detail sidebar in the dark style](data/screenshots/table-sidebar-dark.png) |
 | ![State of aggregation at 1609 °C](data/screenshots/state-of-aggregation-light.png) | ![State of aggregation in the dark style](data/screenshots/state-of-aggregation-dark.png) |
 | ![Electron shells of rubidium](data/screenshots/electron-shell-light.png) | ![Electron shells in the dark style](data/screenshots/electron-shell-dark.png) |
-
-## Building the Flatpak bundle
-
-Run these from the root of a clone of this repository — the manifest path is
-relative:
-
-```sh
-flatpak install flathub org.gnome.Sdk//51 org.gnome.Platform//51
-flatpak-builder --user --force-clean --default-branch=stable \
-  --install-deps-from=flathub --state-dir=.flatpak-builder \
-  --repo=.flatpak-builder/repo .flatpak-builder/build io.github.Nsider99.Elements.json
-flatpak build-bundle --runtime-repo=https://flathub.org/repo/flathub.flatpakrepo \
-  .flatpak-builder/repo elements-0.1.0.flatpak io.github.Nsider99.Elements stable
-flatpak install --user ./elements-0.1.0.flatpak
-```
-
-The manifest builds the `v0.1.0` tag of this repository, so tag and push the release
-commit before building. The explicit `--default-branch=stable` keeps the ref matching
-the released one; otherwise the build lands on a branch named after the app ID.
-
-`--repo` is what creates the ostree repository that `flatpak build-bundle` reads.
-`.flatpak-builder/` also keeps a cached checkout of the git source, so after moving a
-tag, delete that directory — otherwise the new tag is ignored and the old commit is
-rebuilt.
-
-## Tests
-
-The pure parts — cursor movement, filter state, colour bucketing, electron
-shells and the missing-value reasons — run without a display:
-
-```sh
-python3 -m unittest discover -s tests -t tests
-```
-
-The desktop file, GSettings schema and AppStream metainfo are validated by the
-build:
-
-```sh
-meson test -C build
-```
 
 ## License
 
