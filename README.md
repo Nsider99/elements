@@ -14,6 +14,16 @@ table.
 - Fast search over element names, symbols, atomic numbers and classifications
 - Keyboard navigation across the table and several colour schemes
 
+## Screenshots
+
+![The periodic table with the detail sidebar](data/screenshots/frontpage-1.png)
+
+| Light | Dark |
+| --- | --- |
+| ![Detail sidebar for oxygen](data/screenshots/table-sidebar-light.png) | ![Detail sidebar in the dark style](data/screenshots/table-sidebar-dark.png) |
+| ![State of aggregation at 1609 °C](data/screenshots/state-of-aggregation-light.png) | ![State of aggregation in the dark style](data/screenshots/state-of-aggregation-dark.png) |
+| ![Electron shells of rubidium](data/screenshots/electron-shell-light.png) | ![Electron shells in the dark style](data/screenshots/electron-shell-dark.png) |
+
 ## Building
 
 Requires GTK 4, libadwaita, PyGObject and meson:

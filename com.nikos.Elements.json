@@ -20,7 +20,9 @@
         "/share/man",
         "/share/pkgconfig",
         "*.la",
-        "*.a"
+        "*.a",
+        "*.pyc",
+        "*.pyo"
     ],
     "modules" : [
         {
@@ -30,7 +32,8 @@
             "sources" : [
                 {
                     "type" : "git",
-                    "url" : "file:///home/nikos/Projects"
+                    "url" : "https://github.com/Nsider99/elements.git",
+                    "tag" : "v0.1.0"
                 }
             ]
         }
