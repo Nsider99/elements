@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg height="128px" viewBox="0 0 128 128" width="128px" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <linearGradient id="a" gradientTransform="matrix(0.232143 0 0 0.328947 -8.566619 263.827515)" gradientUnits="userSpaceOnUse" x1="88.595886" x2="536.595886" y1="-449.394012" y2="-449.394012">
+        <stop offset="0" stop-color="#24714e"/>
+        <stop offset="0.039" stop-color="#37c182"/>
+        <stop offset="0.077" stop-color="#24714e"/>
+        <stop offset="0.923" stop-color="#24714e"/>
+        <stop offset="0.962" stop-color="#2ec27e"/>
+        <stop offset="1" stop-color="#24714e"/>
+    </linearGradient>
+    <linearGradient id="b" gradientTransform="matrix(0.706047 0.708165 -0.812286 0.809856 471.863656 86.839478)" gradientUnits="userSpaceOnUse" x1="-304" x2="-304" y1="184" y2="284">
+        <stop offset="0" stop-color="#33d17a"/>
+        <stop offset="1" stop-color="#26a269"/>
+    </linearGradient>
+    <path d="m 20 16 h 88 c 4.417969 0 8 3.582031 8 8 v 84 c 0 4.417969 -3.582031 8 -8 8 h -88 c -4.417969 0 -8 -3.582031 -8 -8 v -84 c 0 -4.417969 3.582031 -8 8 -8 z m 0 0" fill="url(#a)"/>
+    <path d="m 20 12 h 88 c 4.417969 0 8 3.582031 8 8 v 84 c 0 4.417969 -3.582031 8 -8 8 h -88 c -4.417969 0 -8 -3.582031 -8 -8 v -84 c 0 -4.417969 3.582031 -8 8 -8 z m 0 0" fill="url(#b)"/>
+    <!-- "El", vector: the same shape the previous embedded bitmap showed. -->
+    <g fill="#eefdf2" transform="translate(-7.054688 -16.71875)">
+        <path d="m 42 50 h 36 v 7 h -28 v 18 h 25 v 7 h -25 v 19 h 28 v 7 h -36 z"/>
+        <path d="m 89 50 h 7 v 51 q 0 1 1 1 h 6 q 1 0 1 1 v 5 h -10 c -3 0 -5 -3 -5 -6 z"/>
+    </g>
+</svg>

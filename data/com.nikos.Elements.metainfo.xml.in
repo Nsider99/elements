@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>com.nikos.Elements</id>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>GPL-3.0-or-later</project_license>
+
+  <name>Elements</name>
+  <summary>Explore the periodic table</summary>
+  <keywords>
+    <keyword>periodic table</keyword>
+    <keyword>chemistry</keyword>
+    <keyword>elements</keyword>
+    <keyword>element</keyword>
+    <keyword>atoms</keyword>
+    <keyword>science</keyword>
+    <keyword>reference</keyword>
+    <keyword>education</keyword>
+  </keywords>
+  <description>
+    <p>
+      Elements is a periodic table browser for GNOME. It presents all 118
+      known chemical elements in the familiar layout and lets you explore
+      their properties without leaving the table.
+    </p>
+    <p>Features:</p>
+    <ul>
+      <li>Filter by property group, classification and share of Earth's core</li>
+      <li>Discovery timeline slider that reveals elements year by year</li>
+      <li>State-of-aggregation slider showing solid, liquid and gas phases at any temperature</li>
+      <li>Detail sidebar with atomic mass, density, melting and boiling points, half-life, discovery year and discoverer</li>
+      <li>Fast search over element names, symbols, atomic numbers and classifications</li>
+    </ul>
+  </description>
+
+  <developer id="com.nikos">
+    <name>Nikos</name>
+  </developer>
+
+  <translation type="gettext">elements</translation>
+  <launchable type="desktop-id">com.nikos.Elements.desktop</launchable>
+
+  <content_rating type="oars-1.1" />
+
+  <branding>
+    <color type="primary" scheme_preference="light">#3584e4</color>
+    <color type="primary" scheme_preference="dark">#1c71d8</color>
+  </branding>
+
+  <releases>
+    <release version="0.1.0" date="2026-11-29">
+      <description>
+        <p>Initial release.</p>
+      </description>
+    </release>
+  </releases>
+</component>

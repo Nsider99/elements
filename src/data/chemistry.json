@@ -1,0 +1,4489 @@
+{
+  "elements": {
+    "Ac": {
+      "ancient": false,
+      "atomic_number": 89,
+      "boiling": {
+        "kelvin": 3471.15
+      },
+      "category": "Actinide",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#70ABFA",
+      "density": {
+        "g_cm3": 10.07
+      },
+      "discoverer": "André-Louis Debierne",
+      "discovery": "1899",
+      "discovery_year": 1899,
+      "electron_configuration": "[Rn] 6d¹ 7s²",
+      "electronegativity": 1.1,
+      "group": null,
+      "half_life_isotope": "Ac-227",
+      "half_life_seconds": 687008952.0,
+      "mass": null,
+      "mass_number": 227,
+      "melting": {
+        "kelvin": 1323.15
+      },
+      "monoisotopic": false,
+      "name": "Actinium",
+      "occurrence": "radioactive",
+      "oxidation_states": [
+        3
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Ag": {
+      "ancient": true,
+      "atomic_number": 47,
+      "boiling": {
+        "kelvin": 2435.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#C0C0C0",
+      "density": {
+        "g_cm3": 10.49
+      },
+      "discoverer": "Unknown (ancient)",
+      "discovery": "Antiquity",
+      "discovery_year": null,
+      "electron_configuration": "[Kr] 4d¹⁰ 5s¹",
+      "electronegativity": 1.93,
+      "group": 11,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 107.868,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1234.93
+      },
+      "monoisotopic": false,
+      "name": "Silver",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        1
+      ],
+      "period": 5,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "native",
+        "noble-metal"
+      ]
+    },
+    "Al": {
+      "ancient": false,
+      "atomic_number": 13,
+      "boiling": {
+        "kelvin": 2743.15
+      },
+      "category": "Post-transition metal",
+      "core_share": "core-mass-1e-3-to-1e-2",
+      "cpk_color": "#BFA6A6",
+      "density": {
+        "g_cm3": 2.698
+      },
+      "discoverer": "Hans Christian Ørsted",
+      "discovery": "1825",
+      "discovery_year": 1825,
+      "electron_configuration": "[Ne] 3s² 3p¹",
+      "electronegativity": 1.61,
+      "group": 13,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 26.982,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 933.47
+      },
+      "monoisotopic": true,
+      "name": "Aluminium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3
+      ],
+      "period": 3,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "light-metal"
+      ]
+    },
+    "Am": {
+      "ancient": false,
+      "atomic_number": 95,
+      "boiling": {
+        "kelvin": 2284.15
+      },
+      "category": "Actinide",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#545CF2",
+      "density": {
+        "g_cm3": 12.0
+      },
+      "discoverer": "Glenn T. Seaborg / team",
+      "discovery": "1944",
+      "discovery_year": 1944,
+      "electron_configuration": "[Rn] 5f⁷ 7s²",
+      "electronegativity": 1.13,
+      "group": null,
+      "half_life_isotope": "Am-243",
+      "half_life_seconds": 232579512000.0,
+      "mass": null,
+      "mass_number": 243,
+      "melting": {
+        "kelvin": 1449.15
+      },
+      "monoisotopic": false,
+      "name": "Americium",
+      "occurrence": "synthetic",
+      "oxidation_states": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Ar": {
+      "ancient": false,
+      "atomic_number": 18,
+      "boiling": {
+        "kelvin": 87.3
+      },
+      "category": "Noble gas",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#80D1E3",
+      "density": {
+        "g_cm3": 0.001633
+      },
+      "discoverer": "Rayleigh / Ramsay",
+      "discovery": "1894",
+      "discovery_year": 1894,
+      "electron_configuration": "[Ne] 3s² 3p⁶",
+      "electronegativity": null,
+      "group": 18,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 39.948,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 83.81
+      },
+      "monoisotopic": false,
+      "name": "Argon",
+      "occurrence": "primordial",
+      "oxidation_states": [],
+      "period": 3,
+      "stable": true,
+      "state_at_20c": "Gas",
+      "tags": []
+    },
+    "As": {
+      "ancient": false,
+      "atomic_number": 33,
+      "boiling": {
+        "kelvin": 887.15,
+        "note": "subl.",
+        "sublimation": true
+      },
+      "category": "Metalloid",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#BD80E3",
+      "density": {
+        "g_cm3": 5.727
+      },
+      "discoverer": "Albertus Magnus",
+      "discovery": "~1250",
+      "discovery_year": 1250,
+      "electron_configuration": "[Ar] 3d¹⁰ 4s² 4p³",
+      "electronegativity": 2.18,
+      "group": 15,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 74.922,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1090.15,
+        "pressure_atm": 28.0
+      },
+      "monoisotopic": true,
+      "name": "Arsenic",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        -3,
+        3,
+        5
+      ],
+      "period": 4,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "native"
+      ]
+    },
+    "At": {
+      "ancient": false,
+      "atomic_number": 85,
+      "boiling": {
+        "kelvin": 610.15
+      },
+      "category": "Halogen",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#754F45",
+      "density": {
+        "estimated": true,
+        "g_cm3": 6.35
+      },
+      "discoverer": "Corson / MacKenzie / Segrè",
+      "discovery": "1940",
+      "discovery_year": 1940,
+      "electron_configuration": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁵",
+      "electronegativity": 2.2,
+      "group": 17,
+      "half_life_isotope": "At-210",
+      "half_life_seconds": 29160.0,
+      "mass": null,
+      "mass_number": 210,
+      "melting": {
+        "kelvin": 575.15
+      },
+      "monoisotopic": false,
+      "name": "Astatine",
+      "occurrence": "radioactive",
+      "oxidation_states": [
+        -1,
+        1
+      ],
+      "period": 6,
+      "stable": false,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Au": {
+      "ancient": true,
+      "atomic_number": 79,
+      "boiling": {
+        "kelvin": 3129.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#FFD123",
+      "density": {
+        "g_cm3": 19.32
+      },
+      "discoverer": "Unknown (ancient)",
+      "discovery": "Antiquity",
+      "discovery_year": null,
+      "electron_configuration": "[Xe] 4f¹⁴ 5d¹⁰ 6s¹",
+      "electronegativity": 2.54,
+      "group": 11,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 196.967,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1337.33
+      },
+      "monoisotopic": true,
+      "name": "Gold",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        1,
+        3
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "native",
+        "noble-metal"
+      ]
+    },
+    "B": {
+      "ancient": false,
+      "atomic_number": 5,
+      "boiling": {
+        "kelvin": 4200.15
+      },
+      "category": "Metalloid",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#FFB5B5",
+      "density": {
+        "g_cm3": 2.34
+      },
+      "discoverer": "Gay-Lussac / Thénard / Davy",
+      "discovery": "1808",
+      "discovery_year": 1808,
+      "electron_configuration": "[He] 2s² 2p¹",
+      "electronegativity": 2.04,
+      "group": 13,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 10.81,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 2348.15
+      },
+      "monoisotopic": false,
+      "name": "Boron",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3
+      ],
+      "period": 2,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Ba": {
+      "ancient": false,
+      "atomic_number": 56,
+      "boiling": {
+        "kelvin": 2118.15
+      },
+      "category": "Alkaline earth metal",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#00C900",
+      "density": {
+        "g_cm3": 3.62
+      },
+      "discoverer": "Humphry Davy",
+      "discovery": "1808",
+      "discovery_year": 1808,
+      "electron_configuration": "[Xe] 6s²",
+      "electronegativity": 0.89,
+      "group": 2,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 137.327,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1000.15
+      },
+      "monoisotopic": false,
+      "name": "Barium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "light-metal"
+      ]
+    },
+    "Be": {
+      "ancient": false,
+      "atomic_number": 4,
+      "boiling": {
+        "kelvin": 2742.15
+      },
+      "category": "Alkaline earth metal",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#C2FF00",
+      "density": {
+        "g_cm3": 1.85
+      },
+      "discoverer": "Louis Nicolas Vauquelin",
+      "discovery": "1798",
+      "discovery_year": 1798,
+      "electron_configuration": "[He] 2s²",
+      "electronegativity": 1.57,
+      "group": 2,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 9.0122,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1560.15
+      },
+      "monoisotopic": true,
+      "name": "Beryllium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2
+      ],
+      "period": 2,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "light-metal"
+      ]
+    },
+    "Bh": {
+      "ancient": false,
+      "atomic_number": 107,
+      "boiling": {
+        "kelvin": null
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#E00038",
+      "density": {
+        "estimated": true,
+        "g_cm3": 37.0
+      },
+      "discoverer": "Münzenberg / team (GSI)",
+      "discovery": "1981",
+      "discovery_year": 1981,
+      "electron_configuration": "[Rn] 5f¹⁴ 6d⁵ 7s²",
+      "electronegativity": null,
+      "group": 7,
+      "half_life_isotope": "Bh-270",
+      "half_life_seconds": 61.0,
+      "mass": null,
+      "mass_number": 270,
+      "melting": {
+        "kelvin": null
+      },
+      "monoisotopic": false,
+      "name": "Bohrium",
+      "occurrence": "synthetic",
+      "oxidation_states": [
+        7
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Unknown (predicted solid)",
+      "tags": []
+    },
+    "Bi": {
+      "ancient": false,
+      "atomic_number": 83,
+      "boiling": {
+        "kelvin": 1837.15
+      },
+      "category": "Post-transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#9E4FB5",
+      "density": {
+        "g_cm3": 9.78
+      },
+      "discoverer": "Claude François Geoffroy",
+      "discovery": "1753",
+      "discovery_year": 1753,
+      "electron_configuration": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p³",
+      "electronegativity": 2.02,
+      "group": 15,
+      "half_life_isotope": "Bi-209",
+      "half_life_seconds": 5.995944e+26,
+      "mass": 208.98,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 544.55
+      },
+      "monoisotopic": false,
+      "name": "Bismuth",
+      "occurrence": "radioactive",
+      "oxidation_states": [
+        3,
+        5
+      ],
+      "period": 6,
+      "stable": false,
+      "state_at_20c": "Solid",
+      "tags": [
+        "native"
+      ]
+    },
+    "Bk": {
+      "ancient": false,
+      "atomic_number": 97,
+      "boiling": {
+        "estimated": true,
+        "kelvin": 2900.15
+      },
+      "category": "Actinide",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#8A4FE3",
+      "density": {
+        "g_cm3": 14.78
+      },
+      "discoverer": "Seaborg / Thompson / Ghiorso",
+      "discovery": "1949",
+      "discovery_year": 1949,
+      "electron_configuration": "[Rn] 5f⁹ 7s²",
+      "electronegativity": 1.3,
+      "group": null,
+      "half_life_isotope": "Bk-247",
+      "half_life_seconds": 43549488000.0,
+      "mass": null,
+      "mass_number": 247,
+      "melting": {
+        "kelvin": 1323.15
+      },
+      "monoisotopic": false,
+      "name": "Berkelium",
+      "occurrence": "synthetic",
+      "oxidation_states": [
+        3,
+        4
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Br": {
+      "ancient": false,
+      "atomic_number": 35,
+      "boiling": {
+        "kelvin": 331.95
+      },
+      "category": "Halogen",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#A62929",
+      "density": {
+        "g_cm3": 3.12
+      },
+      "discoverer": "Antoine Jérôme Balard",
+      "discovery": "1826",
+      "discovery_year": 1826,
+      "electron_configuration": "[Ar] 3d¹⁰ 4s² 4p⁵",
+      "electronegativity": 2.96,
+      "group": 17,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 79.904,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 265.95
+      },
+      "monoisotopic": false,
+      "name": "Bromine",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        -1,
+        1,
+        3,
+        5,
+        7
+      ],
+      "period": 4,
+      "stable": true,
+      "state_at_20c": "Liquid",
+      "tags": []
+    },
+    "C": {
+      "ancient": true,
+      "atomic_number": 6,
+      "boiling": {
+        "kelvin": 3915.15,
+        "note": "subl.",
+        "sublimation": true
+      },
+      "category": "Nonmetal",
+      "core_share": "core-mass-1e-2-to-1",
+      "cpk_color": "#909090",
+      "density": {
+        "form": "graphite",
+        "g_cm3": 2.267
+      },
+      "discoverer": "Unknown (ancient)",
+      "discovery": "Antiquity",
+      "discovery_year": null,
+      "electron_configuration": "[He] 2s² 2p²",
+      "electronegativity": 2.55,
+      "group": 14,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 12.011,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 3915.15,
+        "note": "subl.",
+        "sublimation": true
+      },
+      "monoisotopic": false,
+      "name": "Carbon",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        -4,
+        2,
+        4
+      ],
+      "period": 2,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "life-process",
+        "native"
+      ]
+    },
+    "Ca": {
+      "ancient": false,
+      "atomic_number": 20,
+      "boiling": {
+        "kelvin": 1757.15
+      },
+      "category": "Alkaline earth metal",
+      "core_share": "core-mass-1e-3-to-1e-2",
+      "cpk_color": "#3DFF00",
+      "density": {
+        "g_cm3": 1.54
+      },
+      "discoverer": "Humphry Davy",
+      "discovery": "1808",
+      "discovery_year": 1808,
+      "electron_configuration": "[Ar] 4s²",
+      "electronegativity": 1.0,
+      "group": 2,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 40.078,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1115.15
+      },
+      "monoisotopic": false,
+      "name": "Calcium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2
+      ],
+      "period": 4,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "life-process",
+        "light-metal"
+      ]
+    },
+    "Cd": {
+      "ancient": false,
+      "atomic_number": 48,
+      "boiling": {
+        "kelvin": 1040.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#FFD98F",
+      "density": {
+        "g_cm3": 8.69
+      },
+      "discoverer": "Friedrich Stromeyer",
+      "discovery": "1817",
+      "discovery_year": 1817,
+      "electron_configuration": "[Kr] 4d¹⁰ 5s²",
+      "electronegativity": 1.69,
+      "group": 12,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 112.414,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 594.22
+      },
+      "monoisotopic": false,
+      "name": "Cadmium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2
+      ],
+      "period": 5,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Ce": {
+      "ancient": false,
+      "atomic_number": 58,
+      "boiling": {
+        "kelvin": 3716.15
+      },
+      "category": "Lanthanide",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#FFFFC7",
+      "density": {
+        "g_cm3": 6.77
+      },
+      "discoverer": "Berzelius / Hisinger / Klaproth",
+      "discovery": "1803",
+      "discovery_year": 1803,
+      "electron_configuration": "[Xe] 4f¹ 5d¹ 6s²",
+      "electronegativity": 1.12,
+      "group": null,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 140.116,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1071.15
+      },
+      "monoisotopic": false,
+      "name": "Cerium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3,
+        4
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Cf": {
+      "ancient": false,
+      "atomic_number": 98,
+      "boiling": {
+        "estimated": true,
+        "kelvin": 1745.15
+      },
+      "category": "Actinide",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#A136D4",
+      "density": {
+        "g_cm3": 15.1
+      },
+      "discoverer": "Seaborg / Thompson / Ghiorso / Street",
+      "discovery": "1950",
+      "discovery_year": 1950,
+      "electron_configuration": "[Rn] 5f¹⁰ 7s²",
+      "electronegativity": 1.3,
+      "group": null,
+      "half_life_isotope": "Cf-251",
+      "half_life_seconds": 28338724800.0,
+      "mass": null,
+      "mass_number": 251,
+      "melting": {
+        "kelvin": 1173.15
+      },
+      "monoisotopic": false,
+      "name": "Californium",
+      "occurrence": "synthetic",
+      "oxidation_states": [
+        3,
+        4
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Cl": {
+      "ancient": false,
+      "atomic_number": 17,
+      "boiling": {
+        "kelvin": 239.11
+      },
+      "category": "Halogen",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#1FF01F",
+      "density": {
+        "g_cm3": 0.002898
+      },
+      "discoverer": "Carl Wilhelm Scheele",
+      "discovery": "1774",
+      "discovery_year": 1774,
+      "electron_configuration": "[Ne] 3s² 3p⁵",
+      "electronegativity": 3.16,
+      "group": 17,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 35.45,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 171.65
+      },
+      "monoisotopic": false,
+      "name": "Chlorine",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        -1,
+        1,
+        3,
+        5,
+        7
+      ],
+      "period": 3,
+      "stable": true,
+      "state_at_20c": "Gas",
+      "tags": [
+        "life-process"
+      ]
+    },
+    "Cm": {
+      "ancient": false,
+      "atomic_number": 96,
+      "boiling": {
+        "kelvin": 3383.15
+      },
+      "category": "Actinide",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#785CE3",
+      "density": {
+        "g_cm3": 13.51
+      },
+      "discoverer": "Seaborg / James / Ghiorso",
+      "discovery": "1944",
+      "discovery_year": 1944,
+      "electron_configuration": "[Rn] 5f⁷ 6d¹ 7s²",
+      "electronegativity": 1.28,
+      "group": null,
+      "half_life_isotope": "Cm-247",
+      "half_life_seconds": 492298560000000.0,
+      "mass": null,
+      "mass_number": 247,
+      "melting": {
+        "kelvin": 1613.15
+      },
+      "monoisotopic": false,
+      "name": "Curium",
+      "occurrence": "synthetic",
+      "oxidation_states": [
+        3,
+        4
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Cn": {
+      "ancient": false,
+      "atomic_number": 112,
+      "boiling": {
+        "estimated": true,
+        "kelvin": 357.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": null,
+      "density": {
+        "estimated": true,
+        "g_cm3": 23.7
+      },
+      "discoverer": "Hofmann / team (GSI)",
+      "discovery": "1996",
+      "discovery_year": 1996,
+      "electron_configuration": "[Rn] 5f¹⁴ 6d¹⁰ 7s²",
+      "electronegativity": null,
+      "group": 12,
+      "half_life_isotope": "Cn-285",
+      "half_life_seconds": 29.0,
+      "mass": null,
+      "mass_number": 285,
+      "melting": {
+        "kelvin": null
+      },
+      "monoisotopic": false,
+      "name": "Copernicium",
+      "occurrence": "synthetic",
+      "oxidation_states": [],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Unknown (predicted liquid/gas)",
+      "tags": []
+    },
+    "Co": {
+      "ancient": false,
+      "atomic_number": 27,
+      "boiling": {
+        "kelvin": 3200.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-4-to-1e-3",
+      "cpk_color": "#F090A0",
+      "density": {
+        "g_cm3": 8.86
+      },
+      "discoverer": "Georg Brandt",
+      "discovery": "1735",
+      "discovery_year": 1735,
+      "electron_configuration": "[Ar] 3d⁷ 4s²",
+      "electronegativity": 1.88,
+      "group": 9,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 58.933,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1768.15
+      },
+      "monoisotopic": true,
+      "name": "Cobalt",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2,
+        3
+      ],
+      "period": 4,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "ferromagnetic",
+        "life-process"
+      ]
+    },
+    "Cr": {
+      "ancient": false,
+      "atomic_number": 24,
+      "boiling": {
+        "kelvin": 2944.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-4-to-1e-3",
+      "cpk_color": "#8A99C7",
+      "density": {
+        "g_cm3": 7.14
+      },
+      "discoverer": "Louis Nicolas Vauquelin",
+      "discovery": "1797",
+      "discovery_year": 1797,
+      "electron_configuration": "[Ar] 3d⁵ 4s¹",
+      "electronegativity": 1.66,
+      "group": 6,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 51.996,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 2180.15
+      },
+      "monoisotopic": false,
+      "name": "Chromium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2,
+        3,
+        6
+      ],
+      "period": 4,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Cs": {
+      "ancient": false,
+      "atomic_number": 55,
+      "boiling": {
+        "kelvin": 944.15
+      },
+      "category": "Alkali metal",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#57178F",
+      "density": {
+        "g_cm3": 1.873
+      },
+      "discoverer": "Robert Bunsen / Gustav Kirchhoff",
+      "discovery": "1860",
+      "discovery_year": 1860,
+      "electron_configuration": "[Xe] 6s¹",
+      "electronegativity": 0.79,
+      "group": 1,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 132.905,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 301.65
+      },
+      "monoisotopic": true,
+      "name": "Cesium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        1
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "light-metal"
+      ]
+    },
+    "Cu": {
+      "ancient": true,
+      "atomic_number": 29,
+      "boiling": {
+        "kelvin": 2835.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#C88033",
+      "density": {
+        "g_cm3": 8.96
+      },
+      "discoverer": "Unknown (ancient)",
+      "discovery": "Antiquity",
+      "discovery_year": null,
+      "electron_configuration": "[Ar] 3d¹⁰ 4s¹",
+      "electronegativity": 1.9,
+      "group": 11,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 63.546,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1357.77
+      },
+      "monoisotopic": false,
+      "name": "Copper",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        1,
+        2
+      ],
+      "period": 4,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "life-process",
+        "native",
+        "noble-metal"
+      ]
+    },
+    "Db": {
+      "ancient": false,
+      "atomic_number": 105,
+      "boiling": {
+        "kelvin": null
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#D1004F",
+      "density": {
+        "estimated": true,
+        "g_cm3": 29.3
+      },
+      "discoverer": "Flerov / team (Dubna)",
+      "discovery": "1967",
+      "discovery_year": 1967,
+      "electron_configuration": "[Rn] 5f¹⁴ 6d³ 7s²",
+      "electronegativity": null,
+      "group": 5,
+      "half_life_isotope": "Db-268",
+      "half_life_seconds": 100800.0,
+      "mass": null,
+      "mass_number": 268,
+      "melting": {
+        "kelvin": null
+      },
+      "monoisotopic": false,
+      "name": "Dubnium",
+      "occurrence": "synthetic",
+      "oxidation_states": [
+        5
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Unknown (predicted solid)",
+      "tags": []
+    },
+    "Ds": {
+      "ancient": false,
+      "atomic_number": 110,
+      "boiling": {
+        "kelvin": null
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": null,
+      "density": {
+        "estimated": true,
+        "g_cm3": 34.8
+      },
+      "discoverer": "Hofmann / team (GSI)",
+      "discovery": "1994",
+      "discovery_year": 1994,
+      "electron_configuration": "[Rn] 5f¹⁴ 6d⁸ 7s²",
+      "electronegativity": null,
+      "group": 10,
+      "half_life_isotope": "Ds-281",
+      "half_life_seconds": 12.7,
+      "mass": null,
+      "mass_number": 281,
+      "melting": {
+        "kelvin": null
+      },
+      "monoisotopic": false,
+      "name": "Darmstadtium",
+      "occurrence": "synthetic",
+      "oxidation_states": [],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Unknown (predicted solid)",
+      "tags": []
+    },
+    "Dy": {
+      "ancient": false,
+      "atomic_number": 66,
+      "boiling": {
+        "kelvin": 2840.15
+      },
+      "category": "Lanthanide",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#1FFFC7",
+      "density": {
+        "g_cm3": 8.55
+      },
+      "discoverer": "Paul-Émile Lecoq de Boisbaudran",
+      "discovery": "1886",
+      "discovery_year": 1886,
+      "electron_configuration": "[Xe] 4f¹⁰ 6s²",
+      "electronegativity": 1.22,
+      "group": null,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 162.5,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1685.15
+      },
+      "monoisotopic": false,
+      "name": "Dysprosium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Er": {
+      "ancient": false,
+      "atomic_number": 68,
+      "boiling": {
+        "kelvin": 3141.15
+      },
+      "category": "Lanthanide",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#00E675",
+      "density": {
+        "g_cm3": 9.07
+      },
+      "discoverer": "Carl Gustaf Mosander",
+      "discovery": "1843",
+      "discovery_year": 1843,
+      "electron_configuration": "[Xe] 4f¹² 6s²",
+      "electronegativity": 1.24,
+      "group": null,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 167.259,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1802.15
+      },
+      "monoisotopic": false,
+      "name": "Erbium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Es": {
+      "ancient": false,
+      "atomic_number": 99,
+      "boiling": {
+        "estimated": true,
+        "kelvin": 1269.15
+      },
+      "category": "Actinide",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#B31FD4",
+      "density": {
+        "estimated": true,
+        "g_cm3": 8.84
+      },
+      "discoverer": "Ghiorso / team",
+      "discovery": "1952",
+      "discovery_year": 1952,
+      "electron_configuration": "[Rn] 5f¹¹ 7s²",
+      "electronegativity": 1.3,
+      "group": null,
+      "half_life_isotope": "Es-252",
+      "half_life_seconds": 40754880.0,
+      "mass": null,
+      "mass_number": 252,
+      "melting": {
+        "kelvin": 1133.15
+      },
+      "monoisotopic": false,
+      "name": "Einsteinium",
+      "occurrence": "synthetic",
+      "oxidation_states": [
+        3
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Eu": {
+      "ancient": false,
+      "atomic_number": 63,
+      "boiling": {
+        "kelvin": 1802.15
+      },
+      "category": "Lanthanide",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#61FFC7",
+      "density": {
+        "g_cm3": 5.24
+      },
+      "discoverer": "Eugène-Anatole Demarçay",
+      "discovery": "1901",
+      "discovery_year": 1901,
+      "electron_configuration": "[Xe] 4f⁷ 6s²",
+      "electronegativity": 1.2,
+      "group": null,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 151.964,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1095.15
+      },
+      "monoisotopic": false,
+      "name": "Europium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2,
+        3
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "F": {
+      "ancient": false,
+      "atomic_number": 9,
+      "boiling": {
+        "kelvin": 85.04
+      },
+      "category": "Halogen",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#90E050",
+      "density": {
+        "g_cm3": 0.001553
+      },
+      "discoverer": "Henri Moissan",
+      "discovery": "1886",
+      "discovery_year": 1886,
+      "electron_configuration": "[He] 2s² 2p⁵",
+      "electronegativity": 3.98,
+      "group": 17,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 18.998,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 53.48
+      },
+      "monoisotopic": true,
+      "name": "Fluorine",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        -1
+      ],
+      "period": 2,
+      "stable": true,
+      "state_at_20c": "Gas",
+      "tags": []
+    },
+    "Fe": {
+      "ancient": true,
+      "atomic_number": 26,
+      "boiling": {
+        "kelvin": 3135.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-gt-1",
+      "cpk_color": "#E06633",
+      "density": {
+        "g_cm3": 7.874
+      },
+      "discoverer": "Unknown (ancient)",
+      "discovery": "Antiquity",
+      "discovery_year": null,
+      "electron_configuration": "[Ar] 3d⁶ 4s²",
+      "electronegativity": 1.83,
+      "group": 8,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 55.845,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1811.15
+      },
+      "monoisotopic": false,
+      "name": "Iron",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2,
+        3
+      ],
+      "period": 4,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "ferromagnetic",
+        "life-process",
+        "native"
+      ]
+    },
+    "Fl": {
+      "ancient": false,
+      "atomic_number": 114,
+      "boiling": {
+        "estimated": true,
+        "kelvin": 333.15
+      },
+      "category": "Post-transition metal",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": null,
+      "density": {
+        "estimated": true,
+        "g_cm3": 14.0
+      },
+      "discoverer": "Oganessian / team (JINR)",
+      "discovery": "1998",
+      "discovery_year": 1998,
+      "electron_configuration": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p²",
+      "electronegativity": null,
+      "group": 14,
+      "half_life_isotope": "Fl-289",
+      "half_life_seconds": 1.9,
+      "mass": null,
+      "mass_number": 289,
+      "melting": {
+        "kelvin": null
+      },
+      "monoisotopic": false,
+      "name": "Flerovium",
+      "occurrence": "synthetic",
+      "oxidation_states": [],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Unknown (predicted liquid/gas)",
+      "tags": []
+    },
+    "Fm": {
+      "ancient": false,
+      "atomic_number": 100,
+      "boiling": {
+        "kelvin": null
+      },
+      "category": "Actinide",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#B31FBA",
+      "density": {
+        "estimated": true,
+        "g_cm3": 9.7
+      },
+      "discoverer": "Ghiorso / team",
+      "discovery": "1952",
+      "discovery_year": 1952,
+      "electron_configuration": "[Rn] 5f¹² 7s²",
+      "electronegativity": 1.3,
+      "group": null,
+      "half_life_isotope": "Fm-257",
+      "half_life_seconds": 8683200.0,
+      "mass": null,
+      "mass_number": 257,
+      "melting": {
+        "estimated": true,
+        "kelvin": 1800.15
+      },
+      "monoisotopic": false,
+      "name": "Fermium",
+      "occurrence": "synthetic",
+      "oxidation_states": [
+        3
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Unknown (predicted solid)",
+      "tags": []
+    },
+    "Fr": {
+      "ancient": false,
+      "atomic_number": 87,
+      "boiling": {
+        "estimated": true,
+        "kelvin": 950.15
+      },
+      "category": "Alkali metal",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#420066",
+      "density": {
+        "estimated": true,
+        "g_cm3": 1.87
+      },
+      "discoverer": "Marguerite Perey",
+      "discovery": "1939",
+      "discovery_year": 1939,
+      "electron_configuration": "[Rn] 7s¹",
+      "electronegativity": 0.79,
+      "group": 1,
+      "half_life_isotope": "Fr-223",
+      "half_life_seconds": 1320.0,
+      "mass": null,
+      "mass_number": 223,
+      "melting": {
+        "estimated": true,
+        "kelvin": 300.15
+      },
+      "monoisotopic": false,
+      "name": "Francium",
+      "occurrence": "radioactive",
+      "oxidation_states": [
+        1
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Ga": {
+      "ancient": false,
+      "atomic_number": 31,
+      "boiling": {
+        "kelvin": 2477.15
+      },
+      "category": "Post-transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#C28F8F",
+      "density": {
+        "g_cm3": 5.91
+      },
+      "discoverer": "Paul-Émile Lecoq de Boisbaudran",
+      "discovery": "1875",
+      "discovery_year": 1875,
+      "electron_configuration": "[Ar] 3d¹⁰ 4s² 4p¹",
+      "electronegativity": 1.81,
+      "group": 13,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 69.723,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 302.91
+      },
+      "monoisotopic": false,
+      "name": "Gallium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3
+      ],
+      "period": 4,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Gd": {
+      "ancient": false,
+      "atomic_number": 64,
+      "boiling": {
+        "kelvin": 3546.15
+      },
+      "category": "Lanthanide",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#45FFC7",
+      "density": {
+        "g_cm3": 7.9
+      },
+      "discoverer": "Jean Charles Galissard de Marignac",
+      "discovery": "1880",
+      "discovery_year": 1880,
+      "electron_configuration": "[Xe] 4f⁷ 5d¹ 6s²",
+      "electronegativity": 1.2,
+      "group": null,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 157.25,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1586.15
+      },
+      "monoisotopic": false,
+      "name": "Gadolinium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "ferromagnetic"
+      ]
+    },
+    "Ge": {
+      "ancient": false,
+      "atomic_number": 32,
+      "boiling": {
+        "kelvin": 3106.15
+      },
+      "category": "Metalloid",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#668F8F",
+      "density": {
+        "g_cm3": 5.323
+      },
+      "discoverer": "Clemens Winkler",
+      "discovery": "1886",
+      "discovery_year": 1886,
+      "electron_configuration": "[Ar] 3d¹⁰ 4s² 4p²",
+      "electronegativity": 2.01,
+      "group": 14,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 72.63,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1211.4
+      },
+      "monoisotopic": false,
+      "name": "Germanium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2,
+        4
+      ],
+      "period": 4,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "H": {
+      "ancient": false,
+      "atomic_number": 1,
+      "boiling": {
+        "kelvin": 20.28
+      },
+      "category": "Nonmetal",
+      "core_share": "core-mass-1e-2-to-1",
+      "cpk_color": "#FFFFFF",
+      "density": {
+        "g_cm3": 8.375e-05
+      },
+      "discoverer": "Henry Cavendish",
+      "discovery": "1766",
+      "discovery_year": 1766,
+      "electron_configuration": "1s¹",
+      "electronegativity": 2.2,
+      "group": 1,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 1.008,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 13.99
+      },
+      "monoisotopic": false,
+      "name": "Hydrogen",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        -1,
+        1
+      ],
+      "period": 1,
+      "stable": true,
+      "state_at_20c": "Gas",
+      "tags": [
+        "life-process"
+      ]
+    },
+    "He": {
+      "ancient": false,
+      "atomic_number": 2,
+      "boiling": {
+        "kelvin": 4.22
+      },
+      "category": "Noble gas",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#D9FFFF",
+      "density": {
+        "g_cm3": 0.000164
+      },
+      "discoverer": "Pierre Janssen / Norman Lockyer",
+      "discovery": "1868",
+      "discovery_year": 1868,
+      "electron_configuration": "1s²",
+      "electronegativity": null,
+      "group": 18,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 4.0026,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1.15
+      },
+      "monoisotopic": false,
+      "name": "Helium",
+      "occurrence": "primordial",
+      "oxidation_states": [],
+      "period": 1,
+      "stable": true,
+      "state_at_20c": "Gas",
+      "tags": []
+    },
+    "Hf": {
+      "ancient": false,
+      "atomic_number": 72,
+      "boiling": {
+        "kelvin": 4876.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#4DC2FF",
+      "density": {
+        "g_cm3": 13.31
+      },
+      "discoverer": "Dirk Coster / George de Hevesy",
+      "discovery": "1923",
+      "discovery_year": 1923,
+      "electron_configuration": "[Xe] 4f¹⁴ 5d² 6s²",
+      "electronegativity": 1.3,
+      "group": 4,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 178.49,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 2506.15
+      },
+      "monoisotopic": false,
+      "name": "Hafnium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        4
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Hg": {
+      "ancient": true,
+      "atomic_number": 80,
+      "boiling": {
+        "kelvin": 629.88
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#B8B8D0",
+      "density": {
+        "g_cm3": 13.534
+      },
+      "discoverer": "Unknown (ancient)",
+      "discovery": "Antiquity",
+      "discovery_year": null,
+      "electron_configuration": "[Xe] 4f¹⁴ 5d¹⁰ 6s²",
+      "electronegativity": 2.0,
+      "group": 12,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 200.592,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 234.32
+      },
+      "monoisotopic": false,
+      "name": "Mercury",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        1,
+        2
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Liquid",
+      "tags": [
+        "native"
+      ]
+    },
+    "Ho": {
+      "ancient": false,
+      "atomic_number": 67,
+      "boiling": {
+        "kelvin": 2993.15
+      },
+      "category": "Lanthanide",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#00FF9C",
+      "density": {
+        "g_cm3": 8.8
+      },
+      "discoverer": "Marc Delafontaine / Jacques-Louis Soret",
+      "discovery": "1878",
+      "discovery_year": 1878,
+      "electron_configuration": "[Xe] 4f¹¹ 6s²",
+      "electronegativity": 1.23,
+      "group": null,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 164.93,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1734.15
+      },
+      "monoisotopic": true,
+      "name": "Holmium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Hs": {
+      "ancient": false,
+      "atomic_number": 108,
+      "boiling": {
+        "kelvin": null
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#E6002E",
+      "density": {
+        "estimated": true,
+        "g_cm3": 41.0
+      },
+      "discoverer": "Münzenberg / team (GSI)",
+      "discovery": "1984",
+      "discovery_year": 1984,
+      "electron_configuration": "[Rn] 5f¹⁴ 6d⁶ 7s²",
+      "electronegativity": null,
+      "group": 8,
+      "half_life_isotope": "Hs-269",
+      "half_life_seconds": 9.7,
+      "mass": null,
+      "mass_number": 269,
+      "melting": {
+        "kelvin": null
+      },
+      "monoisotopic": false,
+      "name": "Hassium",
+      "occurrence": "synthetic",
+      "oxidation_states": [
+        8
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Unknown (predicted solid)",
+      "tags": []
+    },
+    "I": {
+      "ancient": false,
+      "atomic_number": 53,
+      "boiling": {
+        "kelvin": 457.45
+      },
+      "category": "Halogen",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#940094",
+      "density": {
+        "g_cm3": 4.93
+      },
+      "discoverer": "Bernard Courtois",
+      "discovery": "1811",
+      "discovery_year": 1811,
+      "electron_configuration": "[Kr] 4d¹⁰ 5s² 5p⁵",
+      "electronegativity": 2.66,
+      "group": 17,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 126.904,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 386.85
+      },
+      "monoisotopic": true,
+      "name": "Iodine",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        -1,
+        1,
+        3,
+        5,
+        7
+      ],
+      "period": 5,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "life-process"
+      ]
+    },
+    "In": {
+      "ancient": false,
+      "atomic_number": 49,
+      "boiling": {
+        "kelvin": 2345.15
+      },
+      "category": "Post-transition metal",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#A67573",
+      "density": {
+        "g_cm3": 7.31
+      },
+      "discoverer": "Ferdinand Reich / Hieronymous Richter",
+      "discovery": "1863",
+      "discovery_year": 1863,
+      "electron_configuration": "[Kr] 4d¹⁰ 5s² 5p¹",
+      "electronegativity": 1.78,
+      "group": 13,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 114.818,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 429.75
+      },
+      "monoisotopic": false,
+      "name": "Indium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3
+      ],
+      "period": 5,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Ir": {
+      "ancient": false,
+      "atomic_number": 77,
+      "boiling": {
+        "kelvin": 4701.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#175487",
+      "density": {
+        "g_cm3": 22.56
+      },
+      "discoverer": "Smithson Tennant",
+      "discovery": "1803",
+      "discovery_year": 1803,
+      "electron_configuration": "[Xe] 4f¹⁴ 5d⁷ 6s²",
+      "electronegativity": 2.2,
+      "group": 9,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 192.217,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 2719.15
+      },
+      "monoisotopic": false,
+      "name": "Iridium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3,
+        4
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "native",
+        "noble-metal"
+      ]
+    },
+    "K": {
+      "ancient": false,
+      "atomic_number": 19,
+      "boiling": {
+        "kelvin": 1032.15
+      },
+      "category": "Alkali metal",
+      "core_share": "core-mass-1e-4-to-1e-3",
+      "cpk_color": "#8F40D4",
+      "density": {
+        "g_cm3": 0.862
+      },
+      "discoverer": "Humphry Davy",
+      "discovery": "1807",
+      "discovery_year": 1807,
+      "electron_configuration": "[Ar] 4s¹",
+      "electronegativity": 0.82,
+      "group": 1,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 39.098,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 336.65
+      },
+      "monoisotopic": false,
+      "name": "Potassium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        1
+      ],
+      "period": 4,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "life-process",
+        "light-metal"
+      ]
+    },
+    "Kr": {
+      "ancient": false,
+      "atomic_number": 36,
+      "boiling": {
+        "kelvin": 119.73
+      },
+      "category": "Noble gas",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#5CB8D1",
+      "density": {
+        "g_cm3": 0.003425
+      },
+      "discoverer": "Ramsay / Travers",
+      "discovery": "1898",
+      "discovery_year": 1898,
+      "electron_configuration": "[Ar] 3d¹⁰ 4s² 4p⁶",
+      "electronegativity": 3.0,
+      "group": 18,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 83.798,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 115.78
+      },
+      "monoisotopic": false,
+      "name": "Krypton",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2
+      ],
+      "period": 4,
+      "stable": true,
+      "state_at_20c": "Gas",
+      "tags": []
+    },
+    "La": {
+      "ancient": false,
+      "atomic_number": 57,
+      "boiling": {
+        "kelvin": 3737.15
+      },
+      "category": "Lanthanide",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#70D4FF",
+      "density": {
+        "g_cm3": 6.15
+      },
+      "discoverer": "Carl Gustaf Mosander",
+      "discovery": "1839",
+      "discovery_year": 1839,
+      "electron_configuration": "[Xe] 5d¹ 6s²",
+      "electronegativity": 1.1,
+      "group": null,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 138.905,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1193.15
+      },
+      "monoisotopic": false,
+      "name": "Lanthanum",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "light-metal"
+      ]
+    },
+    "Li": {
+      "ancient": false,
+      "atomic_number": 3,
+      "boiling": {
+        "kelvin": 1615.15
+      },
+      "category": "Alkali metal",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#CC80FF",
+      "density": {
+        "g_cm3": 0.534
+      },
+      "discoverer": "Johan August Arfwedson",
+      "discovery": "1817",
+      "discovery_year": 1817,
+      "electron_configuration": "[He] 2s¹",
+      "electronegativity": 0.98,
+      "group": 1,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 6.94,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 453.65
+      },
+      "monoisotopic": false,
+      "name": "Lithium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        1
+      ],
+      "period": 2,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "light-metal"
+      ]
+    },
+    "Lr": {
+      "ancient": false,
+      "atomic_number": 103,
+      "boiling": {
+        "kelvin": null
+      },
+      "category": "Actinide",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#C70066",
+      "density": {
+        "estimated": true,
+        "g_cm3": 14.4
+      },
+      "discoverer": "Ghiorso / Sikkeland / Larsh / Latimer",
+      "discovery": "1961",
+      "discovery_year": 1961,
+      "electron_configuration": "[Rn] 5f¹⁴ 7s² 7p¹",
+      "electronegativity": 1.3,
+      "group": null,
+      "half_life_isotope": "Lr-266",
+      "half_life_seconds": 39600.0,
+      "mass": null,
+      "mass_number": 266,
+      "melting": {
+        "estimated": true,
+        "kelvin": 1900.15
+      },
+      "monoisotopic": false,
+      "name": "Lawrencium",
+      "occurrence": "synthetic",
+      "oxidation_states": [
+        3
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Unknown (predicted solid)",
+      "tags": []
+    },
+    "Lu": {
+      "ancient": false,
+      "atomic_number": 71,
+      "boiling": {
+        "kelvin": 3675.15
+      },
+      "category": "Lanthanide",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#00AB24",
+      "density": {
+        "g_cm3": 9.84
+      },
+      "discoverer": "Georges Urbain / Carl Auer von Welsbach",
+      "discovery": "1907",
+      "discovery_year": 1907,
+      "electron_configuration": "[Xe] 4f¹⁴ 5d¹ 6s²",
+      "electronegativity": 1.27,
+      "group": null,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 174.967,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1936.15
+      },
+      "monoisotopic": false,
+      "name": "Lutetium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Lv": {
+      "ancient": false,
+      "atomic_number": 116,
+      "boiling": {
+        "estimated": true,
+        "kelvin": 1073.15
+      },
+      "category": "Post-transition metal",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": null,
+      "density": {
+        "estimated": true,
+        "g_cm3": 12.9
+      },
+      "discoverer": "Oganessian / team (JINR)",
+      "discovery": "2000",
+      "discovery_year": 2000,
+      "electron_configuration": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁴",
+      "electronegativity": null,
+      "group": 16,
+      "half_life_isotope": "Lv-293",
+      "half_life_seconds": 0.061,
+      "mass": null,
+      "mass_number": 293,
+      "melting": {
+        "kelvin": null
+      },
+      "monoisotopic": false,
+      "name": "Livermorium",
+      "occurrence": "synthetic",
+      "oxidation_states": [],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Unknown (predicted solid)",
+      "tags": []
+    },
+    "Mc": {
+      "ancient": false,
+      "atomic_number": 115,
+      "boiling": {
+        "estimated": true,
+        "kelvin": 1373.15
+      },
+      "category": "Post-transition metal",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": null,
+      "density": {
+        "estimated": true,
+        "g_cm3": 13.5
+      },
+      "discoverer": "Oganessian / team (JINR)",
+      "discovery": "2003",
+      "discovery_year": 2003,
+      "electron_configuration": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p³",
+      "electronegativity": null,
+      "group": 15,
+      "half_life_isotope": "Mc-290",
+      "half_life_seconds": 0.65,
+      "mass": null,
+      "mass_number": 290,
+      "melting": {
+        "kelvin": null
+      },
+      "monoisotopic": false,
+      "name": "Moscovium",
+      "occurrence": "synthetic",
+      "oxidation_states": [],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Unknown (predicted solid)",
+      "tags": []
+    },
+    "Md": {
+      "ancient": false,
+      "atomic_number": 101,
+      "boiling": {
+        "kelvin": null
+      },
+      "category": "Actinide",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#B30DA6",
+      "density": {
+        "estimated": true,
+        "g_cm3": 10.3
+      },
+      "discoverer": "Ghiorso / Harvey / Choppin / Thompson / Seaborg",
+      "discovery": "1955",
+      "discovery_year": 1955,
+      "electron_configuration": "[Rn] 5f¹³ 7s²",
+      "electronegativity": 1.3,
+      "group": null,
+      "half_life_isotope": "Md-258",
+      "half_life_seconds": 4449600.0,
+      "mass": null,
+      "mass_number": 258,
+      "melting": {
+        "estimated": true,
+        "kelvin": 1100.15
+      },
+      "monoisotopic": false,
+      "name": "Mendelevium",
+      "occurrence": "synthetic",
+      "oxidation_states": [
+        2,
+        3
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Unknown (predicted solid)",
+      "tags": []
+    },
+    "Mg": {
+      "ancient": false,
+      "atomic_number": 12,
+      "boiling": {
+        "kelvin": 1364.15
+      },
+      "category": "Alkaline earth metal",
+      "core_share": "core-mass-1e-3-to-1e-2",
+      "cpk_color": "#8AFF00",
+      "density": {
+        "g_cm3": 1.738
+      },
+      "discoverer": "Joseph Black",
+      "discovery": "1755",
+      "discovery_year": 1755,
+      "electron_configuration": "[Ne] 3s²",
+      "electronegativity": 1.31,
+      "group": 2,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 24.305,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 923.15
+      },
+      "monoisotopic": false,
+      "name": "Magnesium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2
+      ],
+      "period": 3,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "life-process",
+        "light-metal"
+      ]
+    },
+    "Mn": {
+      "ancient": false,
+      "atomic_number": 25,
+      "boiling": {
+        "kelvin": 2334.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-4-to-1e-3",
+      "cpk_color": "#9C7AC7",
+      "density": {
+        "g_cm3": 7.3
+      },
+      "discoverer": "Johan Gottlieb Gahn",
+      "discovery": "1774",
+      "discovery_year": 1774,
+      "electron_configuration": "[Ar] 3d⁵ 4s²",
+      "electronegativity": 1.55,
+      "group": 7,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 54.938,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1519.15
+      },
+      "monoisotopic": true,
+      "name": "Manganese",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2,
+        3,
+        4,
+        6,
+        7
+      ],
+      "period": 4,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "life-process"
+      ]
+    },
+    "Mo": {
+      "ancient": false,
+      "atomic_number": 42,
+      "boiling": {
+        "kelvin": 4912.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#54B5B5",
+      "density": {
+        "g_cm3": 10.28
+      },
+      "discoverer": "Carl Wilhelm Scheele",
+      "discovery": "1778",
+      "discovery_year": 1778,
+      "electron_configuration": "[Kr] 4d⁵ 5s¹",
+      "electronegativity": 2.16,
+      "group": 6,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 95.95,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 2896.15
+      },
+      "monoisotopic": false,
+      "name": "Molybdenum",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        4,
+        6
+      ],
+      "period": 5,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "life-process"
+      ]
+    },
+    "Mt": {
+      "ancient": false,
+      "atomic_number": 109,
+      "boiling": {
+        "kelvin": null
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#EB0026",
+      "density": {
+        "estimated": true,
+        "g_cm3": 37.4
+      },
+      "discoverer": "Münzenberg / team (GSI)",
+      "discovery": "1982",
+      "discovery_year": 1982,
+      "electron_configuration": "[Rn] 5f¹⁴ 6d⁷ 7s²",
+      "electronegativity": null,
+      "group": 9,
+      "half_life_isotope": "Mt-278",
+      "half_life_seconds": 7.6,
+      "mass": null,
+      "mass_number": 278,
+      "melting": {
+        "kelvin": null
+      },
+      "monoisotopic": false,
+      "name": "Meitnerium",
+      "occurrence": "synthetic",
+      "oxidation_states": [],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Unknown (predicted solid)",
+      "tags": []
+    },
+    "N": {
+      "ancient": false,
+      "atomic_number": 7,
+      "boiling": {
+        "kelvin": 77.35
+      },
+      "category": "Nonmetal",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#3050F8",
+      "density": {
+        "g_cm3": 0.001145
+      },
+      "discoverer": "Daniel Rutherford",
+      "discovery": "1772",
+      "discovery_year": 1772,
+      "electron_configuration": "[He] 2s² 2p³",
+      "electronegativity": 3.04,
+      "group": 15,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 14.007,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 63.15
+      },
+      "monoisotopic": false,
+      "name": "Nitrogen",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        -3,
+        3,
+        5
+      ],
+      "period": 2,
+      "stable": true,
+      "state_at_20c": "Gas",
+      "tags": [
+        "life-process"
+      ]
+    },
+    "Na": {
+      "ancient": false,
+      "atomic_number": 11,
+      "boiling": {
+        "kelvin": 1156.15
+      },
+      "category": "Alkali metal",
+      "core_share": "core-mass-1e-4-to-1e-3",
+      "cpk_color": "#AB5CF2",
+      "density": {
+        "g_cm3": 0.968
+      },
+      "discoverer": "Humphry Davy",
+      "discovery": "1807",
+      "discovery_year": 1807,
+      "electron_configuration": "[Ne] 3s¹",
+      "electronegativity": 0.93,
+      "group": 1,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 22.99,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 370.87
+      },
+      "monoisotopic": true,
+      "name": "Sodium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        1
+      ],
+      "period": 3,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "life-process",
+        "light-metal"
+      ]
+    },
+    "Nb": {
+      "ancient": false,
+      "atomic_number": 41,
+      "boiling": {
+        "kelvin": 5017.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#73C2C9",
+      "density": {
+        "g_cm3": 8.57
+      },
+      "discoverer": "Charles Hatchett",
+      "discovery": "1801",
+      "discovery_year": 1801,
+      "electron_configuration": "[Kr] 4d⁴ 5s¹",
+      "electronegativity": 1.6,
+      "group": 5,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 92.906,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 2750.15
+      },
+      "monoisotopic": true,
+      "name": "Niobium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3,
+        5
+      ],
+      "period": 5,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Nd": {
+      "ancient": false,
+      "atomic_number": 60,
+      "boiling": {
+        "kelvin": 3347.15
+      },
+      "category": "Lanthanide",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#C7FFC7",
+      "density": {
+        "g_cm3": 7.01
+      },
+      "discoverer": "Carl Auer von Welsbach",
+      "discovery": "1885",
+      "discovery_year": 1885,
+      "electron_configuration": "[Xe] 4f⁴ 6s²",
+      "electronegativity": 1.14,
+      "group": null,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 144.242,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1289.15
+      },
+      "monoisotopic": false,
+      "name": "Neodymium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Ne": {
+      "ancient": false,
+      "atomic_number": 10,
+      "boiling": {
+        "kelvin": 27.1
+      },
+      "category": "Noble gas",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#B3E3F5",
+      "density": {
+        "g_cm3": 0.000825
+      },
+      "discoverer": "William Ramsay / Morris Travers",
+      "discovery": "1898",
+      "discovery_year": 1898,
+      "electron_configuration": "[He] 2s² 2p⁶",
+      "electronegativity": null,
+      "group": 18,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 20.18,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 24.56
+      },
+      "monoisotopic": false,
+      "name": "Neon",
+      "occurrence": "primordial",
+      "oxidation_states": [],
+      "period": 2,
+      "stable": true,
+      "state_at_20c": "Gas",
+      "tags": []
+    },
+    "Nh": {
+      "ancient": false,
+      "atomic_number": 113,
+      "boiling": {
+        "estimated": true,
+        "kelvin": 1373.15
+      },
+      "category": "Post-transition metal",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": null,
+      "density": {
+        "estimated": true,
+        "g_cm3": 16.0
+      },
+      "discoverer": "Kosuke Morita / team (RIKEN)",
+      "discovery": "2004",
+      "discovery_year": 2004,
+      "electron_configuration": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p¹",
+      "electronegativity": null,
+      "group": 13,
+      "half_life_isotope": "Nh-286",
+      "half_life_seconds": 9.5,
+      "mass": null,
+      "mass_number": 286,
+      "melting": {
+        "kelvin": null
+      },
+      "monoisotopic": false,
+      "name": "Nihonium",
+      "occurrence": "synthetic",
+      "oxidation_states": [],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Unknown (predicted solid)",
+      "tags": []
+    },
+    "Ni": {
+      "ancient": false,
+      "atomic_number": 28,
+      "boiling": {
+        "kelvin": 3186.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-gt-1",
+      "cpk_color": "#50D050",
+      "density": {
+        "g_cm3": 8.908
+      },
+      "discoverer": "Axel Fredrik Cronstedt",
+      "discovery": "1751",
+      "discovery_year": 1751,
+      "electron_configuration": "[Ar] 3d⁸ 4s²",
+      "electronegativity": 1.91,
+      "group": 10,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 58.693,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1728.15
+      },
+      "monoisotopic": false,
+      "name": "Nickel",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2,
+        3
+      ],
+      "period": 4,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "ferromagnetic",
+        "life-process",
+        "native"
+      ]
+    },
+    "No": {
+      "ancient": false,
+      "atomic_number": 102,
+      "boiling": {
+        "kelvin": null
+      },
+      "category": "Actinide",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#BD0D87",
+      "density": {
+        "estimated": true,
+        "g_cm3": 9.9
+      },
+      "discoverer": "Flerov / team (Dubna)",
+      "discovery": "1957",
+      "discovery_year": 1957,
+      "electron_configuration": "[Rn] 5f¹⁴ 7s²",
+      "electronegativity": 1.3,
+      "group": null,
+      "half_life_isotope": "No-259",
+      "half_life_seconds": 3480.0,
+      "mass": null,
+      "mass_number": 259,
+      "melting": {
+        "estimated": true,
+        "kelvin": 1100.15
+      },
+      "monoisotopic": false,
+      "name": "Nobelium",
+      "occurrence": "synthetic",
+      "oxidation_states": [
+        2,
+        3
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Unknown (predicted solid)",
+      "tags": []
+    },
+    "Np": {
+      "ancient": false,
+      "atomic_number": 93,
+      "boiling": {
+        "kelvin": 4175.15
+      },
+      "category": "Actinide",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#0080FF",
+      "density": {
+        "g_cm3": 20.45
+      },
+      "discoverer": "McMillan / Abelson",
+      "discovery": "1940",
+      "discovery_year": 1940,
+      "electron_configuration": "[Rn] 5f⁴ 6d¹ 7s²",
+      "electronegativity": 1.36,
+      "group": null,
+      "half_life_isotope": "Np-237",
+      "half_life_seconds": 67533264000000.0,
+      "mass": null,
+      "mass_number": 237,
+      "melting": {
+        "kelvin": 917.15
+      },
+      "monoisotopic": false,
+      "name": "Neptunium",
+      "occurrence": "synthetic",
+      "oxidation_states": [
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "O": {
+      "ancient": false,
+      "atomic_number": 8,
+      "boiling": {
+        "kelvin": 90.19
+      },
+      "category": "Nonmetal",
+      "core_share": "core-mass-1e-2-to-1",
+      "cpk_color": "#FF0D0D",
+      "density": {
+        "g_cm3": 0.001308
+      },
+      "discoverer": "Priestley / Scheele",
+      "discovery": "1774",
+      "discovery_year": 1774,
+      "electron_configuration": "[He] 2s² 2p⁴",
+      "electronegativity": 3.44,
+      "group": 16,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 15.999,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 54.36
+      },
+      "monoisotopic": false,
+      "name": "Oxygen",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        -2
+      ],
+      "period": 2,
+      "stable": true,
+      "state_at_20c": "Gas",
+      "tags": [
+        "life-process"
+      ]
+    },
+    "Og": {
+      "ancient": false,
+      "atomic_number": 118,
+      "boiling": {
+        "estimated": true,
+        "kelvin": 353.15
+      },
+      "category": "Noble gas",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": null,
+      "density": {
+        "estimated": true,
+        "g_cm3": 5.0
+      },
+      "discoverer": "Oganessian / team (JINR)",
+      "discovery": "2002",
+      "discovery_year": 2002,
+      "electron_configuration": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁶",
+      "electronegativity": null,
+      "group": 18,
+      "half_life_isotope": "Og-294",
+      "half_life_seconds": 0.0007,
+      "mass": null,
+      "mass_number": 294,
+      "melting": {
+        "kelvin": null
+      },
+      "monoisotopic": false,
+      "name": "Oganesson",
+      "occurrence": "synthetic",
+      "oxidation_states": [],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Unknown (predicted gas/solid)",
+      "tags": []
+    },
+    "Os": {
+      "ancient": false,
+      "atomic_number": 76,
+      "boiling": {
+        "kelvin": 5285.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#266696",
+      "density": {
+        "g_cm3": 22.59
+      },
+      "discoverer": "Smithson Tennant",
+      "discovery": "1803",
+      "discovery_year": 1803,
+      "electron_configuration": "[Xe] 4f¹⁴ 5d⁶ 6s²",
+      "electronegativity": 2.2,
+      "group": 8,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 190.23,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 3306.15
+      },
+      "monoisotopic": false,
+      "name": "Osmium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        4,
+        8
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "native",
+        "noble-metal"
+      ]
+    },
+    "P": {
+      "ancient": false,
+      "atomic_number": 15,
+      "boiling": {
+        "kelvin": 553.65,
+        "note": "white P"
+      },
+      "category": "Nonmetal",
+      "core_share": "core-mass-1e-4-to-1e-3",
+      "cpk_color": "#FF8000",
+      "density": {
+        "form": "white P",
+        "g_cm3": 1.82
+      },
+      "discoverer": "Hennig Brand",
+      "discovery": "1669",
+      "discovery_year": 1669,
+      "electron_configuration": "[Ne] 3s² 3p³",
+      "electronegativity": 2.19,
+      "group": 15,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 30.974,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 317.25,
+        "note": "white P"
+      },
+      "monoisotopic": true,
+      "name": "Phosphorus",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        -3,
+        3,
+        5
+      ],
+      "period": 3,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "life-process"
+      ]
+    },
+    "Pa": {
+      "ancient": false,
+      "atomic_number": 91,
+      "boiling": {
+        "kelvin": 4273.15
+      },
+      "category": "Actinide",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#00A1FF",
+      "density": {
+        "g_cm3": 15.37
+      },
+      "discoverer": "Kasimir Fajans / Oswald Helmuth Göhring",
+      "discovery": "1913",
+      "discovery_year": 1913,
+      "electron_configuration": "[Rn] 5f² 6d¹ 7s²",
+      "electronegativity": 1.5,
+      "group": null,
+      "half_life_isotope": "Pa-231",
+      "half_life_seconds": 1035089280000.0,
+      "mass": 231.036,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1845.15
+      },
+      "monoisotopic": false,
+      "name": "Protactinium",
+      "occurrence": "radioactive",
+      "oxidation_states": [
+        5
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Pb": {
+      "ancient": true,
+      "atomic_number": 82,
+      "boiling": {
+        "kelvin": 2022.15
+      },
+      "category": "Post-transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#575961",
+      "density": {
+        "g_cm3": 11.34
+      },
+      "discoverer": "Unknown (ancient)",
+      "discovery": "Antiquity",
+      "discovery_year": null,
+      "electron_configuration": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p²",
+      "electronegativity": 2.33,
+      "group": 14,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 207.2,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 600.61
+      },
+      "monoisotopic": false,
+      "name": "Lead",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2,
+        4
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "native"
+      ]
+    },
+    "Pd": {
+      "ancient": false,
+      "atomic_number": 46,
+      "boiling": {
+        "kelvin": 3236.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#006985",
+      "density": {
+        "g_cm3": 12.02
+      },
+      "discoverer": "William Hyde Wollaston",
+      "discovery": "1803",
+      "discovery_year": 1803,
+      "electron_configuration": "[Kr] 4d¹⁰",
+      "electronegativity": 2.2,
+      "group": 10,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 106.42,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1828.05
+      },
+      "monoisotopic": false,
+      "name": "Palladium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2,
+        4
+      ],
+      "period": 5,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "native",
+        "noble-metal"
+      ]
+    },
+    "Pm": {
+      "ancient": false,
+      "atomic_number": 61,
+      "boiling": {
+        "kelvin": 3273.15
+      },
+      "category": "Lanthanide",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#A3FFC7",
+      "density": {
+        "g_cm3": 7.26
+      },
+      "discoverer": "Marinsky / Glendenin / Coryell",
+      "discovery": "1945",
+      "discovery_year": 1945,
+      "electron_configuration": "[Xe] 4f⁵ 6s²",
+      "electronegativity": null,
+      "group": null,
+      "half_life_isotope": "Pm-145",
+      "half_life_seconds": 558569520.0,
+      "mass": null,
+      "mass_number": 145,
+      "melting": {
+        "kelvin": 1315.15
+      },
+      "monoisotopic": false,
+      "name": "Promethium",
+      "occurrence": "synthetic",
+      "oxidation_states": [
+        3
+      ],
+      "period": 6,
+      "stable": false,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Po": {
+      "ancient": false,
+      "atomic_number": 84,
+      "boiling": {
+        "kelvin": 1235.15
+      },
+      "category": "Post-transition metal",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#AB5C00",
+      "density": {
+        "g_cm3": 9.2
+      },
+      "discoverer": "Marie Curie / Pierre Curie",
+      "discovery": "1898",
+      "discovery_year": 1898,
+      "electron_configuration": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁴",
+      "electronegativity": 2.0,
+      "group": 16,
+      "half_life_isotope": "Po-209",
+      "half_life_seconds": 3944700000.0,
+      "mass": null,
+      "mass_number": 209,
+      "melting": {
+        "kelvin": 527.15
+      },
+      "monoisotopic": false,
+      "name": "Polonium",
+      "occurrence": "radioactive",
+      "oxidation_states": [
+        -2,
+        2,
+        4,
+        6
+      ],
+      "period": 6,
+      "stable": false,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Pr": {
+      "ancient": false,
+      "atomic_number": 59,
+      "boiling": {
+        "kelvin": 3793.15
+      },
+      "category": "Lanthanide",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#D9FFC7",
+      "density": {
+        "g_cm3": 6.77
+      },
+      "discoverer": "Carl Auer von Welsbach",
+      "discovery": "1885",
+      "discovery_year": 1885,
+      "electron_configuration": "[Xe] 4f³ 6s²",
+      "electronegativity": 1.13,
+      "group": null,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 140.908,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1204.15
+      },
+      "monoisotopic": true,
+      "name": "Praseodymium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3,
+        4
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Pt": {
+      "ancient": false,
+      "atomic_number": 78,
+      "boiling": {
+        "kelvin": 4098.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#D0D0E0",
+      "density": {
+        "g_cm3": 21.45
+      },
+      "discoverer": "Antonio de Ulloa",
+      "discovery": "1735",
+      "discovery_year": 1735,
+      "electron_configuration": "[Xe] 4f¹⁴ 5d⁹ 6s¹",
+      "electronegativity": 2.28,
+      "group": 10,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 195.084,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 2041.45
+      },
+      "monoisotopic": false,
+      "name": "Platinum",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2,
+        4
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "native",
+        "noble-metal"
+      ]
+    },
+    "Pu": {
+      "ancient": false,
+      "atomic_number": 94,
+      "boiling": {
+        "kelvin": 3501.15
+      },
+      "category": "Actinide",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#006BFF",
+      "density": {
+        "g_cm3": 19.8
+      },
+      "discoverer": "Seaborg / McMillan / Kennedy / Wahl",
+      "discovery": "1940",
+      "discovery_year": 1940,
+      "electron_configuration": "[Rn] 5f⁶ 7s²",
+      "electronegativity": 1.28,
+      "group": null,
+      "half_life_isotope": "Pu-244",
+      "half_life_seconds": 2549854080000000.0,
+      "mass": null,
+      "mass_number": 244,
+      "melting": {
+        "kelvin": 912.55
+      },
+      "monoisotopic": false,
+      "name": "Plutonium",
+      "occurrence": "synthetic",
+      "oxidation_states": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Ra": {
+      "ancient": false,
+      "atomic_number": 88,
+      "boiling": {
+        "kelvin": 2010.15
+      },
+      "category": "Alkaline earth metal",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#007D00",
+      "density": {
+        "g_cm3": 5.5
+      },
+      "discoverer": "Marie Curie / Pierre Curie",
+      "discovery": "1898",
+      "discovery_year": 1898,
+      "electron_configuration": "[Rn] 7s²",
+      "electronegativity": 0.9,
+      "group": 2,
+      "half_life_isotope": "Ra-226",
+      "half_life_seconds": 50492160000.0,
+      "mass": null,
+      "mass_number": 226,
+      "melting": {
+        "kelvin": 973.15
+      },
+      "monoisotopic": false,
+      "name": "Radium",
+      "occurrence": "radioactive",
+      "oxidation_states": [
+        2
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Rb": {
+      "ancient": false,
+      "atomic_number": 37,
+      "boiling": {
+        "kelvin": 961.15
+      },
+      "category": "Alkali metal",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#702EB0",
+      "density": {
+        "g_cm3": 1.532
+      },
+      "discoverer": "Robert Bunsen / Gustav Kirchhoff",
+      "discovery": "1861",
+      "discovery_year": 1861,
+      "electron_configuration": "[Kr] 5s¹",
+      "electronegativity": 0.82,
+      "group": 1,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 85.468,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 312.45
+      },
+      "monoisotopic": false,
+      "name": "Rubidium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        1
+      ],
+      "period": 5,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "light-metal"
+      ]
+    },
+    "Re": {
+      "ancient": false,
+      "atomic_number": 75,
+      "boiling": {
+        "kelvin": 5869.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#267DAB",
+      "density": {
+        "g_cm3": 21.02
+      },
+      "discoverer": "Walter Noddack / Ida Noddack / Otto Berg",
+      "discovery": "1925",
+      "discovery_year": 1925,
+      "electron_configuration": "[Xe] 4f¹⁴ 5d⁵ 6s²",
+      "electronegativity": 1.9,
+      "group": 7,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 186.207,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 3459.15
+      },
+      "monoisotopic": false,
+      "name": "Rhenium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        4,
+        6,
+        7
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Rf": {
+      "ancient": false,
+      "atomic_number": 104,
+      "boiling": {
+        "estimated": true,
+        "kelvin": 5773.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#CC0059",
+      "density": {
+        "estimated": true,
+        "g_cm3": 23.2
+      },
+      "discoverer": "Flerov / team (Dubna)",
+      "discovery": "1964",
+      "discovery_year": 1964,
+      "electron_configuration": "[Rn] 5f¹⁴ 6d² 7s²",
+      "electronegativity": null,
+      "group": 4,
+      "half_life_isotope": "Rf-267",
+      "half_life_seconds": 4680.0,
+      "mass": null,
+      "mass_number": 267,
+      "melting": {
+        "estimated": true,
+        "kelvin": 2373.15
+      },
+      "monoisotopic": false,
+      "name": "Rutherfordium",
+      "occurrence": "synthetic",
+      "oxidation_states": [
+        4
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Unknown (predicted solid)",
+      "tags": []
+    },
+    "Rg": {
+      "ancient": false,
+      "atomic_number": 111,
+      "boiling": {
+        "kelvin": null
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": null,
+      "density": {
+        "estimated": true,
+        "g_cm3": 28.7
+      },
+      "discoverer": "Hofmann / team (GSI)",
+      "discovery": "1994",
+      "discovery_year": 1994,
+      "electron_configuration": "[Rn] 5f¹⁴ 6d⁹ 7s²",
+      "electronegativity": null,
+      "group": 11,
+      "half_life_isotope": "Rg-282",
+      "half_life_seconds": 26.0,
+      "mass": null,
+      "mass_number": 282,
+      "melting": {
+        "kelvin": null
+      },
+      "monoisotopic": false,
+      "name": "Roentgenium",
+      "occurrence": "synthetic",
+      "oxidation_states": [],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Unknown (predicted solid)",
+      "tags": []
+    },
+    "Rh": {
+      "ancient": false,
+      "atomic_number": 45,
+      "boiling": {
+        "kelvin": 3968.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#0A7D8C",
+      "density": {
+        "g_cm3": 12.41
+      },
+      "discoverer": "William Hyde Wollaston",
+      "discovery": "1803",
+      "discovery_year": 1803,
+      "electron_configuration": "[Kr] 4d⁸ 5s¹",
+      "electronegativity": 2.28,
+      "group": 9,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 102.905,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 2236.15
+      },
+      "monoisotopic": true,
+      "name": "Rhodium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3
+      ],
+      "period": 5,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "native",
+        "noble-metal"
+      ]
+    },
+    "Rn": {
+      "ancient": false,
+      "atomic_number": 86,
+      "boiling": {
+        "kelvin": 211.35
+      },
+      "category": "Noble gas",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#428296",
+      "density": {
+        "g_cm3": 0.009074
+      },
+      "discoverer": "Friedrich Ernst Dorn",
+      "discovery": "1900",
+      "discovery_year": 1900,
+      "electron_configuration": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁶",
+      "electronegativity": 2.2,
+      "group": 18,
+      "half_life_isotope": "Rn-222",
+      "half_life_seconds": 328320.0,
+      "mass": null,
+      "mass_number": 222,
+      "melting": {
+        "kelvin": 202.15
+      },
+      "monoisotopic": false,
+      "name": "Radon",
+      "occurrence": "radioactive",
+      "oxidation_states": [
+        2
+      ],
+      "period": 6,
+      "stable": false,
+      "state_at_20c": "Gas",
+      "tags": []
+    },
+    "Ru": {
+      "ancient": false,
+      "atomic_number": 44,
+      "boiling": {
+        "kelvin": 4423.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#248F8F",
+      "density": {
+        "g_cm3": 12.37
+      },
+      "discoverer": "Karl Klaus",
+      "discovery": "1844",
+      "discovery_year": 1844,
+      "electron_configuration": "[Kr] 4d⁷ 5s¹",
+      "electronegativity": 2.2,
+      "group": 8,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 101.07,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 2607.15
+      },
+      "monoisotopic": false,
+      "name": "Ruthenium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3,
+        4,
+        8
+      ],
+      "period": 5,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "native",
+        "noble-metal"
+      ]
+    },
+    "S": {
+      "ancient": true,
+      "atomic_number": 16,
+      "boiling": {
+        "kelvin": 717.76
+      },
+      "category": "Nonmetal",
+      "core_share": "core-mass-gt-1",
+      "cpk_color": "#FFFF30",
+      "density": {
+        "g_cm3": 2.07
+      },
+      "discoverer": "Unknown (ancient)",
+      "discovery": "Antiquity",
+      "discovery_year": null,
+      "electron_configuration": "[Ne] 3s² 3p⁴",
+      "electronegativity": 2.58,
+      "group": 16,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 32.06,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 388.36
+      },
+      "monoisotopic": false,
+      "name": "Sulfur",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        -2,
+        4,
+        6
+      ],
+      "period": 3,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "life-process",
+        "native"
+      ]
+    },
+    "Sb": {
+      "ancient": true,
+      "atomic_number": 51,
+      "boiling": {
+        "kelvin": 1860.15
+      },
+      "category": "Metalloid",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#9E63B5",
+      "density": {
+        "g_cm3": 6.697
+      },
+      "discoverer": "Unknown (ancient)",
+      "discovery": "Antiquity",
+      "discovery_year": null,
+      "electron_configuration": "[Kr] 4d¹⁰ 5s² 5p³",
+      "electronegativity": 2.05,
+      "group": 15,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 121.76,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 903.78
+      },
+      "monoisotopic": false,
+      "name": "Antimony",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        -3,
+        3,
+        5
+      ],
+      "period": 5,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "native"
+      ]
+    },
+    "Sc": {
+      "ancient": false,
+      "atomic_number": 21,
+      "boiling": {
+        "kelvin": 3109.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#E6E6E6",
+      "density": {
+        "g_cm3": 2.989
+      },
+      "discoverer": "Lars Fredrik Nilson",
+      "discovery": "1879",
+      "discovery_year": 1879,
+      "electron_configuration": "[Ar] 3d¹ 4s²",
+      "electronegativity": 1.36,
+      "group": 3,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 44.956,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1814.15
+      },
+      "monoisotopic": true,
+      "name": "Scandium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3
+      ],
+      "period": 4,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "light-metal"
+      ]
+    },
+    "Se": {
+      "ancient": false,
+      "atomic_number": 34,
+      "boiling": {
+        "kelvin": 958.15
+      },
+      "category": "Nonmetal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#FFA100",
+      "density": {
+        "g_cm3": 4.81
+      },
+      "discoverer": "Jöns Jacob Berzelius",
+      "discovery": "1817",
+      "discovery_year": 1817,
+      "electron_configuration": "[Ar] 3d¹⁰ 4s² 4p⁴",
+      "electronegativity": 2.55,
+      "group": 16,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 78.971,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 494.15
+      },
+      "monoisotopic": false,
+      "name": "Selenium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        -2,
+        4,
+        6
+      ],
+      "period": 4,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "life-process",
+        "native"
+      ]
+    },
+    "Sg": {
+      "ancient": false,
+      "atomic_number": 106,
+      "boiling": {
+        "kelvin": null
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#D90045",
+      "density": {
+        "estimated": true,
+        "g_cm3": 35.0
+      },
+      "discoverer": "Oganessian / team (Dubna)",
+      "discovery": "1974",
+      "discovery_year": 1974,
+      "electron_configuration": "[Rn] 5f¹⁴ 6d⁴ 7s²",
+      "electronegativity": null,
+      "group": 6,
+      "half_life_isotope": "Sg-269",
+      "half_life_seconds": 186.0,
+      "mass": null,
+      "mass_number": 269,
+      "melting": {
+        "kelvin": null
+      },
+      "monoisotopic": false,
+      "name": "Seaborgium",
+      "occurrence": "synthetic",
+      "oxidation_states": [
+        6
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Unknown (predicted solid)",
+      "tags": []
+    },
+    "Si": {
+      "ancient": false,
+      "atomic_number": 14,
+      "boiling": {
+        "kelvin": 3538.15
+      },
+      "category": "Metalloid",
+      "core_share": "core-mass-gt-1",
+      "cpk_color": "#F0C8A0",
+      "density": {
+        "g_cm3": 2.329
+      },
+      "discoverer": "Jöns Jacob Berzelius",
+      "discovery": "1824",
+      "discovery_year": 1824,
+      "electron_configuration": "[Ne] 3s² 3p²",
+      "electronegativity": 1.9,
+      "group": 14,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 28.085,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1687.15
+      },
+      "monoisotopic": false,
+      "name": "Silicon",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        -4,
+        4
+      ],
+      "period": 3,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Sm": {
+      "ancient": false,
+      "atomic_number": 62,
+      "boiling": {
+        "kelvin": 2067.15
+      },
+      "category": "Lanthanide",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#8FFFC7",
+      "density": {
+        "g_cm3": 7.52
+      },
+      "discoverer": "Paul-Émile Lecoq de Boisbaudran",
+      "discovery": "1879",
+      "discovery_year": 1879,
+      "electron_configuration": "[Xe] 4f⁶ 6s²",
+      "electronegativity": 1.17,
+      "group": null,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 150.36,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1345.15
+      },
+      "monoisotopic": false,
+      "name": "Samarium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2,
+        3
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Sn": {
+      "ancient": true,
+      "atomic_number": 50,
+      "boiling": {
+        "kelvin": 2875.15
+      },
+      "category": "Post-transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#668080",
+      "density": {
+        "g_cm3": 7.287
+      },
+      "discoverer": "Unknown (ancient)",
+      "discovery": "Antiquity",
+      "discovery_year": null,
+      "electron_configuration": "[Kr] 4d¹⁰ 5s² 5p²",
+      "electronegativity": 1.96,
+      "group": 14,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 118.71,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 505.08
+      },
+      "monoisotopic": false,
+      "name": "Tin",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2,
+        4
+      ],
+      "period": 5,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Sr": {
+      "ancient": false,
+      "atomic_number": 38,
+      "boiling": {
+        "kelvin": 1655.15
+      },
+      "category": "Alkaline earth metal",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#00FF00",
+      "density": {
+        "g_cm3": 2.64
+      },
+      "discoverer": "Adair Crawford",
+      "discovery": "1790",
+      "discovery_year": 1790,
+      "electron_configuration": "[Kr] 5s²",
+      "electronegativity": 0.95,
+      "group": 2,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 87.62,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1050.15
+      },
+      "monoisotopic": false,
+      "name": "Strontium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2
+      ],
+      "period": 5,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "light-metal"
+      ]
+    },
+    "Ta": {
+      "ancient": false,
+      "atomic_number": 73,
+      "boiling": {
+        "kelvin": 5731.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#4DA6FF",
+      "density": {
+        "g_cm3": 16.69
+      },
+      "discoverer": "Anders Gustaf Ekeberg",
+      "discovery": "1802",
+      "discovery_year": 1802,
+      "electron_configuration": "[Xe] 4f¹⁴ 5d³ 6s²",
+      "electronegativity": 1.5,
+      "group": 5,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 180.948,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 3290.15
+      },
+      "monoisotopic": false,
+      "name": "Tantalum",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        5
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Tb": {
+      "ancient": false,
+      "atomic_number": 65,
+      "boiling": {
+        "kelvin": 3503.15
+      },
+      "category": "Lanthanide",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#30FFC7",
+      "density": {
+        "g_cm3": 8.23
+      },
+      "discoverer": "Carl Gustaf Mosander",
+      "discovery": "1843",
+      "discovery_year": 1843,
+      "electron_configuration": "[Xe] 4f⁹ 6s²",
+      "electronegativity": 1.1,
+      "group": null,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 158.925,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1629.15
+      },
+      "monoisotopic": true,
+      "name": "Terbium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3,
+        4
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Tc": {
+      "ancient": false,
+      "atomic_number": 43,
+      "boiling": {
+        "kelvin": 4538.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#3B9E9E",
+      "density": {
+        "g_cm3": 11.0
+      },
+      "discoverer": "Carlo Perrier / Emilio Segrè",
+      "discovery": "1937",
+      "discovery_year": 1937,
+      "electron_configuration": "[Kr] 4d⁵ 5s²",
+      "electronegativity": 1.9,
+      "group": 7,
+      "half_life_isotope": "Tc-98",
+      "half_life_seconds": 132541920000000.0,
+      "mass": null,
+      "mass_number": 98,
+      "melting": {
+        "kelvin": 2430.15
+      },
+      "monoisotopic": false,
+      "name": "Technetium",
+      "occurrence": "synthetic",
+      "oxidation_states": [
+        4,
+        7
+      ],
+      "period": 5,
+      "stable": false,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Te": {
+      "ancient": false,
+      "atomic_number": 52,
+      "boiling": {
+        "kelvin": 1261.15
+      },
+      "category": "Metalloid",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#D47A00",
+      "density": {
+        "g_cm3": 6.24
+      },
+      "discoverer": "Franz-Joseph Müller von Reichenstein",
+      "discovery": "1782",
+      "discovery_year": 1782,
+      "electron_configuration": "[Kr] 4d¹⁰ 5s² 5p⁴",
+      "electronegativity": 2.1,
+      "group": 16,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 127.6,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 722.66
+      },
+      "monoisotopic": false,
+      "name": "Tellurium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        -2,
+        4,
+        6
+      ],
+      "period": 5,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "native"
+      ]
+    },
+    "Th": {
+      "ancient": false,
+      "atomic_number": 90,
+      "boiling": {
+        "kelvin": 5061.15
+      },
+      "category": "Actinide",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#00BAFF",
+      "density": {
+        "g_cm3": 11.72
+      },
+      "discoverer": "Jöns Jacob Berzelius",
+      "discovery": "1828",
+      "discovery_year": 1828,
+      "electron_configuration": "[Rn] 6d² 7s²",
+      "electronegativity": 1.3,
+      "group": null,
+      "half_life_isotope": "Th-232",
+      "half_life_seconds": 4.418064e+17,
+      "mass": 232.038,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 2023.15
+      },
+      "monoisotopic": false,
+      "name": "Thorium",
+      "occurrence": "radioactive",
+      "oxidation_states": [
+        4
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Ti": {
+      "ancient": false,
+      "atomic_number": 22,
+      "boiling": {
+        "kelvin": 3560.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-4-to-1e-3",
+      "cpk_color": "#BFC2C7",
+      "density": {
+        "g_cm3": 4.506
+      },
+      "discoverer": "William Gregor",
+      "discovery": "1791",
+      "discovery_year": 1791,
+      "electron_configuration": "[Ar] 3d² 4s²",
+      "electronegativity": 1.54,
+      "group": 4,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 47.867,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1941.15
+      },
+      "monoisotopic": false,
+      "name": "Titanium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2,
+        3,
+        4
+      ],
+      "period": 4,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "light-metal"
+      ]
+    },
+    "Tl": {
+      "ancient": false,
+      "atomic_number": 81,
+      "boiling": {
+        "kelvin": 1746.15
+      },
+      "category": "Post-transition metal",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#A6544D",
+      "density": {
+        "g_cm3": 11.85
+      },
+      "discoverer": "William Crookes",
+      "discovery": "1861",
+      "discovery_year": 1861,
+      "electron_configuration": "[Xe] 4f¹⁴ 5d¹⁰ 6s² 6p¹",
+      "electronegativity": 1.62,
+      "group": 13,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 204.38,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 577.15
+      },
+      "monoisotopic": false,
+      "name": "Thallium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        1,
+        3
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Tm": {
+      "ancient": false,
+      "atomic_number": 69,
+      "boiling": {
+        "kelvin": 2223.15
+      },
+      "category": "Lanthanide",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#00D452",
+      "density": {
+        "g_cm3": 9.32
+      },
+      "discoverer": "Per Teodor Cleve",
+      "discovery": "1879",
+      "discovery_year": 1879,
+      "electron_configuration": "[Xe] 4f¹³ 6s²",
+      "electronegativity": 1.25,
+      "group": null,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 168.934,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1818.15
+      },
+      "monoisotopic": true,
+      "name": "Thulium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Ts": {
+      "ancient": false,
+      "atomic_number": 117,
+      "boiling": {
+        "estimated": true,
+        "kelvin": 883.15
+      },
+      "category": "Halogen",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": null,
+      "density": {
+        "estimated": true,
+        "g_cm3": 7.2
+      },
+      "discoverer": "Oganessian / team (JINR + ORNL)",
+      "discovery": "2010",
+      "discovery_year": 2010,
+      "electron_configuration": "[Rn] 5f¹⁴ 6d¹⁰ 7s² 7p⁵",
+      "electronegativity": null,
+      "group": 17,
+      "half_life_isotope": "Ts-294",
+      "half_life_seconds": 0.051000000000000004,
+      "mass": null,
+      "mass_number": 294,
+      "melting": {
+        "kelvin": null
+      },
+      "monoisotopic": false,
+      "name": "Tennessine",
+      "occurrence": "synthetic",
+      "oxidation_states": [],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Unknown (predicted solid)",
+      "tags": []
+    },
+    "U": {
+      "ancient": false,
+      "atomic_number": 92,
+      "boiling": {
+        "kelvin": 4404.15
+      },
+      "category": "Actinide",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#008FFF",
+      "density": {
+        "g_cm3": 19.1
+      },
+      "discoverer": "Martin Heinrich Klaproth",
+      "discovery": "1789",
+      "discovery_year": 1789,
+      "electron_configuration": "[Rn] 5f³ 6d¹ 7s²",
+      "electronegativity": 1.38,
+      "group": null,
+      "half_life_isotope": "U-238",
+      "half_life_seconds": 1.420092e+17,
+      "mass": 238.029,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1405.35
+      },
+      "monoisotopic": false,
+      "name": "Uranium",
+      "occurrence": "radioactive",
+      "oxidation_states": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "period": 7,
+      "stable": false,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "V": {
+      "ancient": false,
+      "atomic_number": 23,
+      "boiling": {
+        "kelvin": 3680.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-4-to-1e-3",
+      "cpk_color": "#A6A6AB",
+      "density": {
+        "g_cm3": 6.11
+      },
+      "discoverer": "Andrés Manuel del Río",
+      "discovery": "1801",
+      "discovery_year": 1801,
+      "electron_configuration": "[Ar] 3d³ 4s²",
+      "electronegativity": 1.63,
+      "group": 5,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 50.942,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 2183.15
+      },
+      "monoisotopic": false,
+      "name": "Vanadium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2,
+        3,
+        4,
+        5
+      ],
+      "period": 4,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "W": {
+      "ancient": false,
+      "atomic_number": 74,
+      "boiling": {
+        "kelvin": 5828.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#2194D6",
+      "density": {
+        "g_cm3": 19.25
+      },
+      "discoverer": "Juan José Elhuyar / Fausto Elhuyar",
+      "discovery": "1783",
+      "discovery_year": 1783,
+      "electron_configuration": "[Xe] 4f¹⁴ 5d⁴ 6s²",
+      "electronegativity": 2.36,
+      "group": 6,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 183.84,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 3695.15
+      },
+      "monoisotopic": false,
+      "name": "Tungsten",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        4,
+        6
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Xe": {
+      "ancient": false,
+      "atomic_number": 54,
+      "boiling": {
+        "kelvin": 165.05
+      },
+      "category": "Noble gas",
+      "core_share": "core-mass-1e-25-to-1e-10",
+      "cpk_color": "#429EB0",
+      "density": {
+        "g_cm3": 0.005366
+      },
+      "discoverer": "Ramsay / Travers",
+      "discovery": "1898",
+      "discovery_year": 1898,
+      "electron_configuration": "[Kr] 4d¹⁰ 5s² 5p⁶",
+      "electronegativity": 2.6,
+      "group": 18,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 131.293,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 161.4
+      },
+      "monoisotopic": false,
+      "name": "Xenon",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2,
+        4,
+        6,
+        8
+      ],
+      "period": 5,
+      "stable": true,
+      "state_at_20c": "Gas",
+      "tags": []
+    },
+    "Y": {
+      "ancient": false,
+      "atomic_number": 39,
+      "boiling": {
+        "kelvin": 3618.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#94FFFF",
+      "density": {
+        "g_cm3": 4.47
+      },
+      "discoverer": "Johan Gadolin",
+      "discovery": "1794",
+      "discovery_year": 1794,
+      "electron_configuration": "[Kr] 4d¹ 5s²",
+      "electronegativity": 1.22,
+      "group": 3,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 88.906,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1795.15
+      },
+      "monoisotopic": true,
+      "name": "Yttrium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        3
+      ],
+      "period": 5,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "light-metal"
+      ]
+    },
+    "Yb": {
+      "ancient": false,
+      "atomic_number": 70,
+      "boiling": {
+        "kelvin": 1469.15
+      },
+      "category": "Lanthanide",
+      "core_share": "core-mass-1e-10-to-1e-6",
+      "cpk_color": "#00BF38",
+      "density": {
+        "g_cm3": 6.9
+      },
+      "discoverer": "Jean Charles Galissard de Marignac",
+      "discovery": "1878",
+      "discovery_year": 1878,
+      "electron_configuration": "[Xe] 4f¹⁴ 6s²",
+      "electronegativity": 1.1,
+      "group": null,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 173.045,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 1097.15
+      },
+      "monoisotopic": false,
+      "name": "Ytterbium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2,
+        3
+      ],
+      "period": 6,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    },
+    "Zn": {
+      "ancient": false,
+      "atomic_number": 30,
+      "boiling": {
+        "kelvin": 1180.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#7D80B0",
+      "density": {
+        "g_cm3": 7.14
+      },
+      "discoverer": "Andreas Sigismund Marggraf",
+      "discovery": "1746",
+      "discovery_year": 1746,
+      "electron_configuration": "[Ar] 3d¹⁰ 4s²",
+      "electronegativity": 1.65,
+      "group": 12,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 65.38,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 692.68
+      },
+      "monoisotopic": false,
+      "name": "Zinc",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        2
+      ],
+      "period": 4,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": [
+        "life-process",
+        "native"
+      ]
+    },
+    "Zr": {
+      "ancient": false,
+      "atomic_number": 40,
+      "boiling": {
+        "kelvin": 4650.15
+      },
+      "category": "Transition metal",
+      "core_share": "core-mass-1e-6-to-1e-4",
+      "cpk_color": "#94E0E0",
+      "density": {
+        "g_cm3": 6.506
+      },
+      "discoverer": "Martin Heinrich Klaproth",
+      "discovery": "1789",
+      "discovery_year": 1789,
+      "electron_configuration": "[Kr] 4d² 5s²",
+      "electronegativity": 1.33,
+      "group": 4,
+      "half_life_isotope": null,
+      "half_life_seconds": null,
+      "mass": 91.224,
+      "mass_number": null,
+      "melting": {
+        "kelvin": 2125.15
+      },
+      "monoisotopic": false,
+      "name": "Zirconium",
+      "occurrence": "primordial",
+      "oxidation_states": [
+        4
+      ],
+      "period": 5,
+      "stable": true,
+      "state_at_20c": "Solid",
+      "tags": []
+    }
+  },
+  "source": "Atomic weights: IUPAC/CIAAW 2021 abridged table. Melting/boiling points at 1 atm, stored in kelvin. Electron configurations are ground state (noble-gas shorthand). Electronegativities are Pauling values. Oxidation states are characteristic states only. CPK colours are PubChem CPK hex colours, plus the Jmol CPK values for palladium and erbium.",
+  "version": 1
+}

@@ -1,0 +1,19 @@
+# Build artifacts
+build/
+build-*/
+_build/
+.flatpak-builder/
+repo/
+*.flatpak
+
+# Python
+__pycache__/
+*.py[cod]
+
+# Editors and scratch files
+*~
+*.swp
+.vscode/
+
+# Translations: only the source list is tracked
+po/*.pot

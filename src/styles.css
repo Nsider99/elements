@@ -1,0 +1,289 @@
+.periodic-table-grid {
+  margin: 8px;
+}
+
+button.element-button {
+  min-width: 40px;
+  min-height: 40px;
+  border-radius: 8px;
+  padding: 1px;
+}
+
+button.element-button label {
+  line-height: 1;
+}
+
+label.element-number {
+  font-size: 0.69rem;
+  opacity: 0.72;
+}
+
+label.element-symbol {
+  font-size: 0.96rem;
+  font-weight: 700;
+}
+
+label.axis-label {
+  font-size: 0.7rem;
+  font-weight: 600;
+  opacity: 0.75;
+  padding-right: 20px;
+}
+
+.periodic-spacer {
+  min-height: 8px;
+}
+
+button.element-button.selected {
+  box-shadow: inset 0 0 0 2px alpha(@accent_bg_color, 0.95);
+}
+
+button.element-button.category-alkali-metal,
+.legend-swatch.category-alkali-metal {
+  background-color: alpha(#E01B24, 0.7);
+}
+
+button.element-button.category-alkaline-earth-metal,
+.legend-swatch.category-alkaline-earth-metal {
+  background-color: alpha(#986A44, 0.7);
+}
+
+button.element-button.category-transition-metal,
+.legend-swatch.category-transition-metal {
+  background-color: alpha(#3584E4, 0.7);
+}
+
+button.element-button.category-post-transition-metal,
+.legend-swatch.category-post-transition-metal {
+  background-color: alpha(#3D3846, 0.7);
+}
+
+button.element-button.category-metalloid,
+.legend-swatch.category-metalloid {
+  background-color: alpha(#5E5C64, 0.7);
+}
+
+button.element-button.category-nonmetal,
+.legend-swatch.category-nonmetal {
+  background-color: alpha(#E5A50A, 0.7);
+}
+
+button.element-button.category-halogen,
+.legend-swatch.category-halogen {
+  background-color: alpha(#813D9C, 0.7);
+}
+
+button.element-button.category-noble-gas,
+.legend-swatch.category-noble-gas {
+  background-color: alpha(#E66100, 0.7);
+}
+
+button.element-button.category-lanthanide,
+.legend-swatch.category-lanthanide {
+  background-color: alpha(#1C71D8, 0.7);
+}
+
+button.element-button.category-actinide,
+.legend-swatch.category-actinide {
+  background-color: alpha(#1A5FB4, 0.7);
+}
+
+button.element-button.filter-match {
+  background-color: @accent_bg_color;
+  border-color: alpha(@accent_bg_color, 0.95);
+}
+
+/* Colour ramp: six steps, from the lowest to the highest property value. */
+button.element-button.color-1,
+.legend-swatch.color-1 {
+  background-color: alpha(#A5C9F5, 0.7);
+}
+
+button.element-button.color-2,
+.legend-swatch.color-2 {
+  background-color: alpha(#74A9E8, 0.7);
+}
+
+button.element-button.color-3,
+.legend-swatch.color-3 {
+  background-color: alpha(#3584E4, 0.7);
+}
+
+button.element-button.color-4,
+.legend-swatch.color-4 {
+  background-color: alpha(#E5A50A, 0.7);
+}
+
+button.element-button.color-5,
+.legend-swatch.color-5 {
+  background-color: alpha(#E66100, 0.7);
+}
+
+button.element-button.color-6,
+.legend-swatch.color-6 {
+  background-color: alpha(#C01C28, 0.7);
+}
+
+button.element-button.color-5 label,
+button.element-button.color-6 label {
+  color: white;
+}
+
+button.element-button.color-none,
+.legend-swatch.color-none {
+  background-color: alpha(@window_fg_color, 0.06);
+  border-style: dashed;
+}
+
+button.element-button.filter-match label {
+  color: @accent_fg_color;
+}
+
+button.element-button.filter-muted {
+  background-color: alpha(@window_fg_color, 0.08);
+  border-color: alpha(@window_fg_color, 0.18);
+}
+
+button.element-button.filter-muted label {
+  color: alpha(@window_fg_color, 0.62);
+}
+
+.filter-top-row {
+  min-height: 40px;
+}
+
+/* Both states share box metrics so activating a filter cannot resize the row. */
+splitbutton.filter-button > button:first-child {
+  padding: 1px 8px;
+  min-height: 24px;
+  min-width: 0;
+  font-weight: 600;
+}
+
+splitbutton.filter-button > button:last-child {
+  padding: 1px 6px;
+  min-height: 24px;
+}
+
+splitbutton.filter-button.active-filter > button {
+  background-color: @accent_bg_color;
+  border-color: alpha(@accent_bg_color, 0.95);
+  color: @accent_fg_color;
+}
+
+.legend-panel {
+  margin: 4px 8px 8px 8px;
+}
+
+label.legend-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.legend-item {
+  padding: 1px 0;
+}
+
+.legend-flow {
+  margin-left: 105px;
+}
+
+.legend-swatch {
+  min-width: 12px;
+  min-height: 12px;
+  border-radius: 4px;
+  border: 1px solid alpha(@window_fg_color, 0.25);
+}
+
+.legend-swatch.legend-swatch-active {
+  background-color: @accent_bg_color;
+  border-color: alpha(@accent_bg_color, 0.95);
+}
+
+button.legend-item-active label {
+  color: @accent_bg_color;
+}
+
+/* State of Aggregation Colors */
+button.element-button.state-solid,
+.legend-swatch.state-solid {
+  background-color: rgba(222, 221, 218, 0.35);
+}
+
+button.element-button.state-liquid,
+.legend-swatch.state-liquid {
+  background-color: rgba(98, 160, 234, 0.35);
+}
+
+button.element-button.state-gas,
+.legend-swatch.state-gas {
+  background-color: rgba(237, 51, 59, 0.35);
+}
+
+button.element-button.state-unknown,
+.legend-swatch.state-unknown {
+  background-color: rgba(94, 92, 100, 0.15);
+  color: alpha(@window_fg_color, 0.4);
+}
+
+
+.small-button {
+  padding: 1px 8px;
+  min-height: 24px;
+  font-size: 0.85rem;
+}
+
+.sidebar-title-pill {
+  border-radius: 8px;
+  padding: 8px 12px;
+  font-weight: bold;
+  color: white;
+}
+
+.sidebar-title-pill.category-alkali-metal {
+  background-color: alpha(#E01B24, 0.85);
+}
+
+.sidebar-title-pill.category-alkaline-earth-metal {
+  background-color: alpha(#986A44, 0.85);
+}
+
+.sidebar-title-pill.category-transition-metal {
+  background-color: alpha(#3584E4, 0.85);
+}
+
+.sidebar-title-pill.category-post-transition-metal {
+  background-color: alpha(#3D3846, 0.85);
+}
+
+.sidebar-title-pill.category-metalloid {
+  background-color: alpha(#5E5C64, 0.85);
+}
+
+.sidebar-title-pill.category-nonmetal {
+  background-color: alpha(#E5A50A, 0.85);
+}
+
+.sidebar-title-pill.category-halogen {
+  background-color: alpha(#813D9C, 0.85);
+}
+
+.sidebar-title-pill.category-noble-gas {
+  background-color: alpha(#E66100, 0.85);
+}
+
+.sidebar-title-pill.category-lanthanide {
+  background-color: alpha(#1C71D8, 0.85);
+}
+
+.sidebar-title-pill.category-actinide {
+  background-color: alpha(#1A5FB4, 0.85);
+}
+
+.pill {
+  border-radius: 8px;
+  color: @accent_fg_color;
+  background-color: alpha(@accent_bg_color, 0.95);
+  font-weight: bold;
+  color: white;
+}
