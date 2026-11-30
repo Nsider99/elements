@@ -12,10 +12,10 @@ from typing import Union
 
 from gi.repository import Gio, GObject
 
-SCHEMA_ID = "com.nikos.Elements"
+SCHEMA_ID = "io.github.Nsider99.Elements"
 
 #: Preference keys and their defaults; keep in sync with
-#: ``data/com.nikos.Elements.gschema.xml``.
+#: ``data/io.github.Nsider99.Elements.gschema.xml``.
 SHOW_LEGEND = "show-legend"
 AUTO_SHOW_SIDEBAR = "auto-show-sidebar"
 COLOR_SCHEME = "color-scheme"

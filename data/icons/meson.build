@@ -1,4 +1,4 @@
-application_id = 'com.nikos.Elements'
+application_id = 'io.github.Nsider99.Elements'
 
 foreach size : ['128x128', '256x256', '512x512']
   install_data(

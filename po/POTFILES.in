@@ -1,8 +1,8 @@
 # List of source files containing translatable strings.
 # Please keep this file sorted alphabetically.
-data/com.nikos.Elements.desktop.in
-data/com.nikos.Elements.metainfo.xml.in
-data/com.nikos.Elements.gschema.xml
+data/io.github.Nsider99.Elements.desktop.in
+data/io.github.Nsider99.Elements.metainfo.xml.in
+data/io.github.Nsider99.Elements.gschema.xml
 src/coloring.py
 src/data/categories.py
 src/data/facts.py

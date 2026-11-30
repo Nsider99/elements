@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <schemalist gettext-domain="elements">
-	<schema id="com.nikos.Elements" path="/com/nikos/Elements/">
+	<schema id="io.github.Nsider99.Elements" path="/io/github/Nsider99/Elements/">
 		<key name="color-scheme" type="s">
 			<default>'system'</default>
 			<summary>Theme</summary>

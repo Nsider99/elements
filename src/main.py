@@ -35,9 +35,9 @@ class ElementsApplication(Adw.Application):
     """The main application singleton class."""
 
     def __init__(self, version):
-        super().__init__(application_id='com.nikos.Elements',
+        super().__init__(application_id='io.github.Nsider99.Elements',
                          flags=Gio.ApplicationFlags.DEFAULT_FLAGS,
-                         resource_base_path='/com/nikos/Elements')
+                         resource_base_path='/io/github/Nsider99/Elements')
         self._version = version
         self._settings = get_settings()
         self._preferences_dialog = None
@@ -53,7 +53,7 @@ class ElementsApplication(Adw.Application):
         Adw.Application.do_startup(self)
 
         provider = Gtk.CssProvider()
-        provider.load_from_resource('/com/nikos/Elements/styles.css')
+        provider.load_from_resource('/io/github/Nsider99/Elements/styles.css')
         display = Gdk.Display.get_default()
         if display is not None:
             Gtk.StyleContext.add_provider_for_display(
@@ -83,7 +83,7 @@ class ElementsApplication(Adw.Application):
     def on_about_action(self, *args):
         """Callback for the app.about action."""
         about = Adw.AboutDialog(application_name='Elements',
-                                application_icon='com.nikos.Elements',
+                                application_icon='io.github.Nsider99.Elements',
                                 developer_name='Nikos',
                                 version=self._version,
                                 # Translators: Replace "translator-credits" with your name/username, and optionally an email or URL.
@@ -95,7 +95,7 @@ class ElementsApplication(Adw.Application):
     def on_shortcuts_action(self, *args):
         """Callback for the app.shortcuts action."""
         builder = Gtk.Builder()
-        builder.add_from_resource('/com/nikos/Elements/shortcuts-dialog.ui')
+        builder.add_from_resource('/io/github/Nsider99/Elements/shortcuts-dialog.ui')
         dialog = builder.get_object('shortcuts_dialog')
         if dialog is not None:
             dialog.present(self.props.active_window)

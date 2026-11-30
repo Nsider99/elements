@@ -2,7 +2,7 @@
 Name=Elements
 Comment=Explore the periodic table of the elements
 Exec=elements
-Icon=com.nikos.Elements
+Icon=io.github.Nsider99.Elements
 Terminal=false
 Type=Application
 Categories=Science;Chemistry;

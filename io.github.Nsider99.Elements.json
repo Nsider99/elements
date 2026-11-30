@@ -1,5 +1,5 @@
 {
-    "id" : "com.nikos.Elements",
+    "id" : "io.github.Nsider99.Elements",
     "runtime" : "org.gnome.Platform",
     "runtime-version" : "51",
     "sdk" : "org.gnome.Sdk",

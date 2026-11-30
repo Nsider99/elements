@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <component type="desktop-application">
-  <id>com.nikos.Elements</id>
+  <id>io.github.Nsider99.Elements</id>
   <metadata_license>CC0-1.0</metadata_license>
   <project_license>GPL-3.0-or-later</project_license>
 
@@ -51,12 +51,12 @@
     </screenshot>
   </screenshots>
 
-  <developer id="com.nikos">
+  <developer id="io.github.Nsider99">
     <name>Nikos</name>
   </developer>
 
   <translation type="gettext">elements</translation>
-  <launchable type="desktop-id">com.nikos.Elements.desktop</launchable>
+  <launchable type="desktop-id">io.github.Nsider99.Elements.desktop</launchable>
 
   <content_rating type="oars-1.1" />
 

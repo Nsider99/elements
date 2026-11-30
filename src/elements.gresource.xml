@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <gresources>
-  <gresource prefix="/com/nikos/Elements">
+  <gresource prefix="/io/github/Nsider99/Elements">
     <file>styles.css</file>
     <file preprocess="xml-stripblanks">shortcuts-dialog.ui</file>
   </gresource>
