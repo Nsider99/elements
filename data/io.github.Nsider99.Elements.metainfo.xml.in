@@ -35,19 +35,19 @@
   <screenshots>
     <screenshot type="default">
       <caption>All 118 elements with a detail sidebar</caption>
-      <image type="source">https://raw.githubusercontent.com/Nsider99/elements/v0.1.0/data/screenshots/table-sidebar-light.png</image>
+      <image type="source">https://raw.githubusercontent.com/Nsider99/elements/v0.1.1/data/screenshots/table-sidebar-light.png</image>
     </screenshot>
     <screenshot>
       <caption>Solid, liquid and gas at any temperature</caption>
-      <image type="source">https://raw.githubusercontent.com/Nsider99/elements/v0.1.0/data/screenshots/state-of-aggregation-light.png</image>
+      <image type="source">https://raw.githubusercontent.com/Nsider99/elements/v0.1.1/data/screenshots/state-of-aggregation-light.png</image>
     </screenshot>
     <screenshot>
       <caption>Electron shells and ground-state configuration</caption>
-      <image type="source">https://raw.githubusercontent.com/Nsider99/elements/v0.1.0/data/screenshots/electron-shell-light.png</image>
+      <image type="source">https://raw.githubusercontent.com/Nsider99/elements/v0.1.1/data/screenshots/electron-shell-light.png</image>
     </screenshot>
     <screenshot>
       <caption>The same views in the dark style</caption>
-      <image type="source">https://raw.githubusercontent.com/Nsider99/elements/v0.1.0/data/screenshots/table-sidebar-dark.png</image>
+      <image type="source">https://raw.githubusercontent.com/Nsider99/elements/v0.1.1/data/screenshots/table-sidebar-dark.png</image>
     </screenshot>
   </screenshots>
 
@@ -66,6 +66,15 @@
   </branding>
 
   <releases>
+    <release version="0.1.1" date="2026-11-30">
+      <description>
+        <p>New features:</p>
+        <ul>
+          <li>Zoom controls that scale the table up to twice its size</li>
+          <li>Click and drag the table to move it around</li>
+        </ul>
+      </description>
+    </release>
     <release version="0.1.0" date="2026-11-30">
       <description>
         <p>Initial release.</p>
