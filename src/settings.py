@@ -19,6 +19,7 @@ SCHEMA_ID = "io.github.Nsider99.Elements"
 SHOW_LEGEND = "show-legend"
 AUTO_SHOW_SIDEBAR = "auto-show-sidebar"
 COLOR_SCHEME = "color-scheme"
+ZOOM = "zoom"
 
 #: Values accepted by the ``color-scheme`` key, in preference-dialog order.
 COLOR_SCHEME_SYSTEM = "system"
@@ -30,6 +31,7 @@ _DEFAULTS: dict[str, object] = {
     SHOW_LEGEND: True,
     AUTO_SHOW_SIDEBAR: True,
     COLOR_SCHEME: COLOR_SCHEME_SYSTEM,
+    ZOOM: 0,
 }
 
 
@@ -55,6 +57,12 @@ class MemorySettings(GObject.Object):
 
     def set_string(self, key: str, value: str) -> None:
         self._set(key, str(value))
+
+    def get_int(self, key: str) -> int:
+        return int(self._values.get(key, 0))
+
+    def set_int(self, key: str, value: int) -> None:
+        self._set(key, int(value))
 
     def _set(self, key: str, value: object) -> None:
         if self._values.get(key) == value:

@@ -21,5 +21,12 @@
 			<summary>Open the details sidebar automatically</summary>
 			<description>Whether selecting an element or classification opens the details sidebar.</description>
 		</key>
+		<!-- The range mirrors elements.zoom.MAX_LEVEL. -->
+		<key name="zoom" type="i">
+			<default>0</default>
+			<summary>Table zoom</summary>
+			<description>How much the periodic table is enlarged; 0 is the base size and every step makes the tiles larger.</description>
+			<range min="0" max="4"/>
+		</key>
 	</schema>
 </schemalist>

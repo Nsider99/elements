@@ -3,7 +3,7 @@ from __future__ import annotations
 from collections.abc import Iterator
 from gettext import gettext as _
 
-from gi.repository import GLib, GObject, Gtk
+from gi.repository import Gdk, GLib, GObject, Gtk
 
 from elements.coloring import (
     COLOR_CSS_CLASSES,
@@ -22,6 +22,14 @@ from elements.data import (
 )
 from elements.models import Element
 from elements.navigation import STEPS, next_symbol
+from elements.zoom import MAX_LEVEL, clamp_level, factor, percent
+
+_TILE_SIZE = 40
+_TILE_SPACING = 5
+
+# How long after a pan a double click is ignored: the press that ends a pan
+# would otherwise be counted as the first click of one.
+_PAN_SETTLE_MICROSECONDS = 400_000
 
 _STATE_LEGEND_ITEMS: tuple[tuple[str, str, str], ...] = (
     ("Solid", _("Solid"), "state-solid"),
@@ -94,6 +102,13 @@ class PeriodicTableView(Gtk.ScrolledWindow):
         
         self._selected_symbol: str | None = None
         self._horizontal_overflow = False
+        self._zoom_level = 0
+        self._zoom_css_class: str | None = None
+        self._panning = False
+        self._pan_start_h = 0.0
+        self._pan_start_v = 0.0
+        self._pan_ended_at = 0
+        self._suppress_click = False
         self._legend_enabled = True
         self._active_filter_symbols: frozenset[str] | None = None
         self._active_timeline_symbols: frozenset[str] | None = None
@@ -106,8 +121,8 @@ class PeriodicTableView(Gtk.ScrolledWindow):
 
         self._grid = Gtk.Grid()
         self._grid.add_css_class("periodic-table-grid")
-        self._grid.set_row_spacing(5)
-        self._grid.set_column_spacing(5)
+        self._grid.set_row_spacing(_TILE_SPACING)
+        self._grid.set_column_spacing(_TILE_SPACING)
         self._grid.set_row_homogeneous(False)
         self._grid.set_column_homogeneous(False)
         self._grid.set_halign(Gtk.Align.START)
@@ -132,6 +147,7 @@ class PeriodicTableView(Gtk.ScrolledWindow):
 
         self.set_child(container)
         self._install_click_controller()
+        self._install_pan_controller()
         self._connect_adjustment_signals()
 
         self._build_grid()
@@ -364,7 +380,7 @@ class PeriodicTableView(Gtk.ScrolledWindow):
         button.add_css_class("element-button")
         button.add_css_class(self._color_css_by_symbol[element.symbol])
         button.set_tooltip_text(f"{element.name} ({element.symbol})")
-        button.set_size_request(40, 40)
+        button.set_size_request(_TILE_SIZE, _TILE_SIZE)
 
         content = Gtk.Box(orientation=Gtk.Orientation.VERTICAL, spacing=1)
         content.set_valign(Gtk.Align.CENTER)
@@ -411,9 +427,73 @@ class PeriodicTableView(Gtk.ScrolledWindow):
         click.connect("pressed", self._on_pressed)
         self.add_controller(click)
 
+    def _install_pan_controller(self) -> None:
+        """Click and hold to drag the table around, like a map.
+
+        Gestures live in their own groups per widget, so this one keeps the
+        press even when it lands on a tile: dragging straight off a tile pans,
+        while a press and release without movement stays a plain click.
+        """
+        drag = Gtk.GestureDrag()
+        drag.set_button(Gdk.BUTTON_PRIMARY)
+        drag.set_propagation_phase(Gtk.PropagationPhase.CAPTURE)
+        drag.connect("drag-begin", self._on_drag_begin)
+        drag.connect("drag-update", self._on_drag_update)
+        drag.connect("drag-end", self._on_drag_end)
+        # GTK 4 has no drag-cancel; a cancelled gesture emits GtkGesture::cancel.
+        drag.connect("cancel", self._on_drag_end)
+        self.add_controller(drag)
+
+    def _on_drag_begin(
+        self, _gesture: Gtk.GestureDrag, _start_x: float, _start_y: float
+    ) -> None:
+        self._panning = True
+        self._pan_start_h = self.get_hadjustment().get_value()
+        self._pan_start_v = self.get_vadjustment().get_value()
+
+    def _on_drag_update(
+        self, _gesture: Gtk.GestureDrag, offset_x: float, offset_y: float
+    ) -> None:
+        if not self._panning:
+            return
+        if abs(offset_x) > 1.0 or abs(offset_y) > 1.0:
+            # The release would otherwise look like a click on the tile the
+            # drag started from; the click handlers read this flag and skip it.
+            self._suppress_click = True
+            self._set_cursor("grabbing")
+        # The table follows the pointer, so scrolling back equals the offset.
+        self.get_hadjustment().set_value(self._pan_start_h - offset_x)
+        self.get_vadjustment().set_value(self._pan_start_v - offset_y)
+
+    def _on_drag_end(self, *_args: object) -> None:
+        self._panning = False
+        self._set_cursor(None)
+        # A press and release without movement is a plain click: it must stay
+        # eligible as the first click of a double click.
+        if not self._suppress_click:
+            return
+        self._pan_ended_at = GLib.get_monotonic_time()
+        GLib.idle_add(self._clear_suppressed_click)
+
+    def _clear_suppressed_click(self) -> bool:
+        self._suppress_click = False
+        return False
+
+    def _pan_settling(self) -> bool:
+        """True right after a pan, when the release must not start a double click."""
+        return (
+            GLib.get_monotonic_time() - self._pan_ended_at < _PAN_SETTLE_MICROSECONDS
+        )
+
+    def _set_cursor(self, name: str | None) -> None:
+        cursor = None if name is None else Gdk.Cursor.new_from_name(name, None)
+        self.set_cursor(cursor)
+
     def _on_pressed(self, gesture: Gtk.GestureClick, n_press: int, x: float, y: float) -> None:
         """A double click on a tile asks for that element's electron shells."""
         if n_press != 2 or gesture.get_current_button() != 1:
+            return
+        if self._pan_settling():
             return
         symbol = self._element_symbol_at(self.pick(x, y, Gtk.PickFlags.DEFAULT))
         if symbol is None:
@@ -443,9 +523,13 @@ class PeriodicTableView(Gtk.ScrolledWindow):
         return None
 
     def _on_element_clicked(self, _button: Gtk.Button, element: Element) -> None:
+        if self._suppress_click:
+            return
         self.activate_symbol(element.symbol)
 
     def _on_category_clicked(self, button: Gtk.Button, category: str) -> None:
+        if self._suppress_click:
+            return
         button.grab_focus()
         self.emit("category-selected", category)
 
@@ -617,6 +701,51 @@ class PeriodicTableView(Gtk.ScrolledWindow):
     def get_coloring(self) -> str:
         """The colouring mode the table is currently using."""
         return self._coloring
+
+    def get_zoom_level(self) -> int:
+        """The current zoom level; 0 is the table's base size."""
+        return self._zoom_level
+
+    def set_zoom_level(self, level: int) -> bool:
+        """Scales the whole table to ``level``; returns whether it changed."""
+        level = clamp_level(level)
+        if level == self._zoom_level:
+            return False
+        self._zoom_level = level
+        self._apply_zoom()
+        return True
+
+    def zoom_in(self) -> bool:
+        return self.set_zoom_level(self._zoom_level + 1)
+
+    def zoom_out(self) -> bool:
+        return self.set_zoom_level(self._zoom_level - 1)
+
+    def can_zoom_in(self) -> bool:
+        return self._zoom_level < MAX_LEVEL
+
+    def can_zoom_out(self) -> bool:
+        return self._zoom_level > 0
+
+    def _apply_zoom(self) -> None:
+        """Grows the tiles, their spacing and their text all by one factor."""
+        scale = factor(self._zoom_level)
+        tile = round(_TILE_SIZE * scale)
+        spacing = max(_TILE_SPACING, round(_TILE_SPACING * scale))
+
+        self._grid.set_row_spacing(spacing)
+        self._grid.set_column_spacing(spacing)
+        for button in self._buttons.values():
+            button.set_size_request(tile, tile)
+
+        if self._zoom_css_class is not None:
+            self._grid.remove_css_class(self._zoom_css_class)
+            self._zoom_css_class = None
+        if self._zoom_level:
+            self._zoom_css_class = f"zoom-{percent(self._zoom_level)}"
+            self._grid.add_css_class(self._zoom_css_class)
+
+        GLib.idle_add(self._refresh_horizontal_overflow)
 
     def apply_classification_focus(self, category: str | None) -> None:
         for legend_category, button in self._legend_items.items():

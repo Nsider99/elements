@@ -37,6 +37,7 @@ elements_sources = [
   'preferences.py',
   'settings.py',
   'window.py',
+  'zoom.py',
 ]
 
 install_data(elements_sources, install_dir: moduledir)

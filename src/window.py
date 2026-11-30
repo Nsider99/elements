@@ -6,6 +6,7 @@ search popover, and keeps all of them in sync.
 
 from __future__ import annotations
 
+from collections.abc import Callable
 from gettext import gettext as _
 
 from gi.repository import Adw, Gdk, Gio, GLib, Gtk
@@ -26,6 +27,7 @@ from elements.models import Element
 from elements.settings import (
     AUTO_SHOW_SIDEBAR,
     SHOW_LEGEND,
+    ZOOM,
     SettingsType,
     get_settings,
 )
@@ -121,6 +123,8 @@ class ElementsWindow(Adw.ApplicationWindow):
         self._periodic_table.set_legend_visible(
             self._settings.get_boolean(SHOW_LEGEND)
         )
+        self._periodic_table.set_zoom_level(self._settings.get_int(ZOOM))
+        self._zoom_controls = self._build_zoom_controls()
         self._sidebar = ElementSidebar()
         self._sidebar.set_header_end_widget(self._search_button)
         self._table_content = self._build_table_content()
@@ -319,8 +323,64 @@ class ElementsWindow(Adw.ApplicationWindow):
         toolbar.add_top_bar(header_bar)
         toolbar.add_top_bar(self._build_filter_top_bar())
 
-        toolbar.set_content(self._periodic_table)
+        toolbar.set_content(self._build_table_area())
         return toolbar
+
+    def _build_table_area(self) -> Gtk.Widget:
+        """The table with the zoom control floating in its bottom right corner."""
+        overlay = Gtk.Overlay()
+        overlay.set_child(self._periodic_table)
+        overlay.add_overlay(self._zoom_controls)
+        return overlay
+
+    def _build_zoom_controls(self) -> Gtk.Widget:
+        controls = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL)
+        controls.add_css_class("zoom-controls")
+        controls.set_halign(Gtk.Align.END)
+        controls.set_valign(Gtk.Align.END)
+        controls.set_margin_end(12)
+        controls.set_margin_bottom(12)
+
+        self._zoom_out_button = self._create_zoom_button(
+            "\u2212", _("Zoom out"), self._on_zoom_out_clicked
+        )
+        self._zoom_in_button = self._create_zoom_button(
+            "+", _("Zoom in"), self._on_zoom_in_clicked
+        )
+
+        controls.append(self._zoom_out_button)
+        controls.append(self._zoom_in_button)
+        self._update_zoom_buttons()
+        return controls
+
+    def _create_zoom_button(
+        self,
+        label: str,
+        tooltip: str,
+        handler: Callable[[Gtk.Button], None],
+    ) -> Gtk.Button:
+        button = Gtk.Button(label=label)
+        button.add_css_class("flat")
+        button.set_tooltip_text(tooltip)
+        button.connect("clicked", handler)
+        return button
+
+    def _on_zoom_in_clicked(self, _button: Gtk.Button) -> None:
+        self._set_zoom_level(self._periodic_table.get_zoom_level() + 1)
+
+    def _on_zoom_out_clicked(self, _button: Gtk.Button) -> None:
+        self._set_zoom_level(self._periodic_table.get_zoom_level() - 1)
+
+    def _set_zoom_level(self, level: int) -> None:
+        """Zooms the table and remembers the level for the next run."""
+        if self._periodic_table.set_zoom_level(level):
+            self._settings.set_int(ZOOM, self._periodic_table.get_zoom_level())
+        self._update_zoom_buttons()
+
+    def _update_zoom_buttons(self) -> None:
+        # The base size is the smallest, so zooming out stops there.
+        self._zoom_in_button.set_sensitive(self._periodic_table.can_zoom_in())
+        self._zoom_out_button.set_sensitive(self._periodic_table.can_zoom_out())
 
     def _build_filter_top_bar(self) -> Gtk.Widget:
         row = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=12)
