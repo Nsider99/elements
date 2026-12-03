@@ -30,7 +30,7 @@ Every tagged release publishes a self-contained `.flatpak` on the
 [releases page](https://github.com/Nsider99/elements/releases):
 
 ```sh
-flatpak install --user ./elements-0.1.0.flatpak
+flatpak install --user ./elements-0.1.1.flatpak
 flatpak run io.github.Nsider99.Elements
 ```
 
